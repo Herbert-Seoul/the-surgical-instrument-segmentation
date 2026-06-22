@@ -1,0 +1,32 @@
+# Configuration used for the full-dataset 5-fold leave-videos-out CV
+# RunPod RTX 3090, 2026-06-18
+
+dataset:
+  name: CholecSeg8k
+  source: Kaggle (newslab/cholecseg8k)
+  frame_dir: data/full_dataset/frames
+  mask_dir: data/full_dataset/masks
+  total_videos: 17
+  total_annotated_frames: 8080
+  class_mapping:
+    31: instrument  # Grasper (CholecSeg8k class ID)
+    32: instrument  # L-hook (CholecSeg8k class ID)
+    other: background
+  binary_task: true
+
+training:
+  models: [unet, deeplabv3]
+  n_folds: 5
+  split_strategy: leave-videos-out
+  epochs_per_fold: 15
+  batch_size: 4
+  learning_rate: 0.001
+  seed: 42
+  optimizer: Adam
+  loss: CrossEntropyLoss with class_weights [1.0, 3.0]
+  augmentations: standard (see src/surgical_segmentation/training/transforms.py)
+
+evaluation:
+  metrics: [iou, dice, precision, recall, accuracy, confusion_matrix]
+  aggregation: per-fold macro (mean over validation frames per fold)
+  statistical_test: paired t-test across 5 fold-level means

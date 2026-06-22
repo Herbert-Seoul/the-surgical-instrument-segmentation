@@ -1,0 +1,11 @@
+{
+  "benchmark_checkpoint_policy": "metrics-only CV run; no per-fold deployable checkpoints saved",
+  "cuda_available": true,
+  "git_sha_error": "CalledProcessError(128, ['git', 'rev-parse', 'HEAD'])",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "legacy_checkpoint_warning": "outputs/models/instrument_segmentation_model.pth is not the validated full-CV model",
+  "python": "3.10.12",
+  "run_git_sha": null,
+  "run_git_sha_status": "unavailable: run script executed outside the unpacked git repository; original manifest recorded git_sha_error",
+  "torch": "2.1.0+cu118"
+}

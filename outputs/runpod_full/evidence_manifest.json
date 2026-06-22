@@ -1,0 +1,46 @@
+{
+  "description": "Evidence packet for full-dataset 5-fold leave-videos-out CholecSeg8k CV",
+  "generated": "2026-06-19",
+  "files": {
+    "command.txt": {
+      "sha256": "aa6575742e788dbc5552c2247aeef79f12d93b60eb967d8ce42b540a7cb6e6cb",
+      "size_bytes": 665
+    },
+    "comparative/comparison.json": {
+      "sha256": "938526ca7950b886fcdfb49d66ce028cbe4d4ec2b85257a0099bc2f3a3273fe0",
+      "size_bytes": 3587
+    },
+    "comparative/cross_validation_results.json": {
+      "sha256": "8dac62dff085072af3196b53abe1ee98a556fef152b20190149b8ee643a7bf14",
+      "size_bytes": 12943
+    },
+    "config_used.yaml": {
+      "sha256": "123ce4beb85b285a4f8f45302538aa658c33872f5b5befcdf8712e969b77a637",
+      "size_bytes": 981
+    },
+    "environment.txt": {
+      "sha256": "2e7e003e621907512744bacc4bfc587cdca160779ddea791c3754a10479c2f75",
+      "size_bytes": 554
+    },
+    "git_sha.txt": {
+      "sha256": "710550835f24741610cf7165808d005354df9853ffc30a1ef6fd14a11beef47d",
+      "size_bytes": 277
+    },
+    "logs/full_cv.log.gz": {
+      "sha256": "c0caeeab97f11223db711d6678ad144368443ff5ce31d02e7ea1a977896ae557",
+      "size_bytes": 1041092
+    },
+    "logs/training.log.gz": {
+      "sha256": "b5ad6b7ca8f1c4a4dff76b1fdef70ae43f939769a21ad181dbdf35f969097282",
+      "size_bytes": 1037068
+    },
+    "runpod_manifest.json": {
+      "sha256": "ea72af02bbeb48ec2014e5ad6a3f19520d8a649f9567bf05df92a4c3e3a1cc84",
+      "size_bytes": 567
+    },
+    "splits.json": {
+      "sha256": "a93a4b76c5fabc72646fe4a576fea324366550b138a05da64086df9f488f0e90",
+      "size_bytes": 3038
+    }
+  }
+}

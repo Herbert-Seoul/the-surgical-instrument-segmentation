@@ -1,0 +1,31 @@
+architecture: deeplabv3
+batch_size: 2
+class_weights:
+- 1.0
+- 3.0
+epochs: 2
+input_size:
+- 256
+- 256
+learning_rate: 0.001
+loss: CrossEntropyLoss
+normalization:
+  mean:
+  - 0.485
+  - 0.456
+  - 0.406
+  std:
+  - 0.229
+  - 0.224
+  - 0.225
+optimizer: Adam
+seed: 42
+test_videos:
+- video12
+- video17
+- video24
+train_videos:
+- video43
+val_videos:
+- video01
+- video26

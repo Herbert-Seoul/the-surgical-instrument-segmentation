@@ -1,0 +1,1 @@
+scripts/sisvse_transfer.py --sisvse-root /workspace/surgical-run/sisvse/miccai2022_sisvse_dataset --cholecseg-checkpoint outputs/level1_smoke/model_checkpoint.pth --output-dir outputs/level2_transfer_run_b --architecture deeplabv3 --epochs 5 --batch-size 2 --learning-rate 0.0005 --seed 42 --max-train-pairs 1000 --max-val-pairs 240 --max-test-pairs 480 --skip-from-scratch

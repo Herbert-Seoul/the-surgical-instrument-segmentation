@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Models (tracked via Git LFS - see .gitattributes)
+**/checkpoints/*.pth
+**/temp/*.pth
+*.h5
+*.pkl
+
+# Datasets (source independently per licensing)
+/data/
+/datasets/
+/frame_data/
+
+# Allow statistics and analysis PNG files
+!*_statistics.png
+!*_visual_analysis.png
+!*_analysis.png
+
+# Outputs
+preds/
+predictions/
+results/
+# outputs/ is tracked selectively for committed reference artifacts.
+
+# PMC demo outputs excluded for licensing reasons (PMC3752361 is "all rights reserved")
+outputs/generated/pmc3752361_demo_08m00s_30s/
+
+# Development
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Distribution
+dist/
+build/
+*.egg-info/
+
+# Environment
+.env

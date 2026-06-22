@@ -1,0 +1,1 @@
+scripts/train_and_evaluate_full.py --frame-dir data/full_dataset/frames --mask-dir data/full_dataset/masks --output-dir outputs/level1_smoke --architecture deeplabv3 --epochs 2 --batch-size 2 --learning-rate 0.001 --seed 42

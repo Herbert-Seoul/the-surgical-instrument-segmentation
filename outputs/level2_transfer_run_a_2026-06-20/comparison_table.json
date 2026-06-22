@@ -1,0 +1,34 @@
+{
+  "setup": [
+    "zero_shot",
+    "fine_tuned"
+  ],
+  "description": [
+    "CholecSeg8k-trained model applied directly to SISVSE test set",
+    "CholecSeg8k pretrained, fine-tuned on SISVSE train, evaluated on SISVSE test"
+  ],
+  "zero_shot": {
+    "macro_iou": 0.08307880308548898,
+    "macro_dice": 0.1449942629774907,
+    "micro_iou": 0.08918324440331887,
+    "micro_dice": 0.1637616899848209,
+    "n_frames": 120,
+    "bootstrap_ci_iou_95": {
+      "lower": 0.06993841390988201,
+      "upper": 0.09720227459284692,
+      "n": 120
+    }
+  },
+  "fine_tuned": {
+    "macro_iou": 0.4879911907894964,
+    "macro_dice": 0.634545243856768,
+    "micro_iou": 0.470354188796629,
+    "micro_dice": 0.6397835193458761,
+    "n_frames": 120,
+    "bootstrap_ci_iou_95": {
+      "lower": 0.45621829472192094,
+      "upper": 0.5195107012870271,
+      "n": 120
+    }
+  }
+}

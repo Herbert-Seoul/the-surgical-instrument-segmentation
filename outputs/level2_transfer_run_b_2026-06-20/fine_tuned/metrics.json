@@ -1,0 +1,2901 @@
+{
+  "dataset": "SISVSE (real surgical, binary instrument)",
+  "n_frames": 480,
+  "micro_iou": 0.4919471149972963,
+  "micro_dice": 0.65946991022961,
+  "macro_iou": 0.49134966448764067,
+  "macro_dice": 0.6259677704642038,
+  "bootstrap_ci_iou_95": {
+    "lower": 0.47187608611198784,
+    "upper": 0.5107761255287865,
+    "n": 479
+  },
+  "micro_confusion": {
+    "TP": 15266034,
+    "FP": 4608434,
+    "FN": 11157392,
+    "TN": 116424140
+  },
+  "per_image": [
+    {
+      "frame": "R001_ch1_video_01_00-10-37-20.jpg",
+      "iou": 0.1345088626292467,
+      "dice": 0.23712262999430384,
+      "instrument_coverage_pct": 20.984375
+    },
+    {
+      "frame": "R001_ch1_video_01_00-15-18-17.jpg",
+      "iou": 0.0,
+      "dice": 0.0,
+      "instrument_coverage_pct": 0.037434895833333336
+    },
+    {
+      "frame": "R001_ch1_video_01_00-15-45-29.jpg",
+      "iou": 0.5545358808485031,
+      "dice": 0.713442369108681,
+      "instrument_coverage_pct": 5.088216145833333
+    },
+    {
+      "frame": "R001_ch1_video_01_00-19-55-03.jpg",
+      "iou": 0.8203313570641858,
+      "dice": 0.9012989353621957,
+      "instrument_coverage_pct": 11.712239583333334
+    },
+    {
+      "frame": "R001_ch1_video_01_00-21-47-07.jpg",
+      "iou": 0.8212262095016708,
+      "dice": 0.9018387778708468,
+      "instrument_coverage_pct": 11.674153645833334
+    },
+    {
+      "frame": "R001_ch1_video_01_00-22-06-28.jpg",
+      "iou": 0.8282128192434258,
+      "dice": 0.9060354577167524,
+      "instrument_coverage_pct": 9.4013671875
+    },
+    {
+      "frame": "R001_ch1_video_01_00-26-29-12.jpg",
+      "iou": 0.8403088068106708,
+      "dice": 0.9132258713329311,
+      "instrument_coverage_pct": 10.7119140625
+    },
+    {
+      "frame": "R001_ch1_video_01_00-28-00-16.jpg",
+      "iou": 0.44726499671324077,
+      "dice": 0.6180830707976575,
+      "instrument_coverage_pct": 10.570638020833334
+    },
+    {
+      "frame": "R001_ch1_video_01_00-28-05-29.jpg",
+      "iou": 0.12521336721920873,
+      "dice": 0.22255933117583604,
+      "instrument_coverage_pct": 7.681640625
+    },
+    {
+      "frame": "R001_ch1_video_01_00-28-06-21.jpg",
+      "iou": 0.011094242671960762,
+      "dice": 0.021945021945021945,
+      "instrument_coverage_pct": 5.457682291666666
+    },
+    {
+      "frame": "R001_ch1_video_01_00-28-11-22.jpg",
+      "iou": 0.6658899504011184,
+      "dice": 0.7994405035468078,
+      "instrument_coverage_pct": 6.976888020833333
+    },
+    {
+      "frame": "R001_ch1_video_01_00-28-15-24.jpg",
+      "iou": 0.5542922736341523,
+      "dice": 0.7132407244592931,
+      "instrument_coverage_pct": 7.2158203125
+    },
+    {
+      "frame": "R001_ch1_video_01_00-28-18-13.jpg",
+      "iou": 0.792919964819701,
+      "dice": 0.8845012386254936,
+      "instrument_coverage_pct": 6.361653645833333
+    },
+    {
+      "frame": "R001_ch1_video_01_00-29-09-24.jpg",
+      "iou": 0.5851912080994597,
+      "dice": 0.738322550755332,
+      "instrument_coverage_pct": 9.985026041666668
+    },
+    {
+      "frame": "R001_ch1_video_01_00-30-37-00.jpg",
+      "iou": 0.4316202984374542,
+      "dice": 0.6029815292623991,
+      "instrument_coverage_pct": 17.7890625
+    },
+    {
+      "frame": "R001_ch1_video_01_00-30-42-07.jpg",
+      "iou": 0.6645802725058868,
+      "dice": 0.7984959133336558,
+      "instrument_coverage_pct": 11.716471354166668
+    },
+    {
+      "frame": "R001_ch1_video_01_00-30-47-11.jpg",
+      "iou": 0.5109477124183006,
+      "dice": 0.6763274575538012,
+      "instrument_coverage_pct": 15.098307291666666
+    },
+    {
+      "frame": "R001_ch1_video_01_00-31-35-18.jpg",
+      "iou": 0.5550077702159584,
+      "dice": 0.7138327934385553,
+      "instrument_coverage_pct": 4.985026041666667
+    },
+    {
+      "frame": "R001_ch1_video_01_00-34-08-22.jpg",
+      "iou": 0.08682094206466437,
+      "dice": 0.15977046209604348,
+      "instrument_coverage_pct": 2.968424479166667
+    },
+    {
+      "frame": "R001_ch1_video_01_00-35-07-02.jpg",
+      "iou": 0.4789650982141484,
+      "dice": 0.6477030442334294,
+      "instrument_coverage_pct": 19.389973958333336
+    },
+    {
+      "frame": "R001_ch1_video_01_00-36-00-11.jpg",
+      "iou": 0.8379217976859258,
+      "dice": 0.9118144185905286,
+      "instrument_coverage_pct": 16.658203125
+    },
+    {
+      "frame": "R001_ch1_video_01_00-37-03-21.jpg",
+      "iou": 0.46161930069510126,
+      "dice": 0.6316546319216902,
+      "instrument_coverage_pct": 21.075520833333332
+    },
+    {
+      "frame": "R001_ch1_video_01_00-38-54-16.jpg",
+      "iou": 0.8747351984643997,
+      "dice": 0.9331826694040817,
+      "instrument_coverage_pct": 31.293619791666664
+    },
+    {
+      "frame": "R001_ch1_video_01_00-39-13-24.jpg",
+      "iou": 0.8183866279069767,
+      "dice": 0.9001238959274209,
+      "instrument_coverage_pct": 43.7861328125
+    },
+    {
+      "frame": "R001_ch1_video_01_00-39-14-28.jpg",
+      "iou": 0.8647272884807001,
+      "dice": 0.9274571073448953,
+      "instrument_coverage_pct": 14.029622395833332
+    },
+    {
+      "frame": "R001_ch1_video_01_00-40-01-28.jpg",
+      "iou": 0.4825528962885883,
+      "dice": 0.6509756211688738,
+      "instrument_coverage_pct": 8.5458984375
+    },
+    {
+      "frame": "R001_ch1_video_01_00-45-34-02.jpg",
+      "iou": 0.5268317735676786,
+      "dice": 0.6900979959785022,
+      "instrument_coverage_pct": 26.73828125
+    },
+    {
+      "frame": "R001_ch1_video_01_00-46-32-12.jpg",
+      "iou": 0.44163216526526955,
+      "dice": 0.6126835622927522,
+      "instrument_coverage_pct": 7.469401041666666
+    },
+    {
+      "frame": "R001_ch1_video_01_00-49-05-15.jpg",
+      "iou": 0.47788537032190526,
+      "dice": 0.6467150699486452,
+      "instrument_coverage_pct": 29.170247395833332
+    },
+    {
+      "frame": "R001_ch1_video_01_00-53-21-03.jpg",
+      "iou": 0.48718279181863877,
+      "dice": 0.6551754021075984,
+      "instrument_coverage_pct": 21.861979166666668
+    },
+    {
+      "frame": "R001_ch1_video_01_00-56-00-11.jpg",
+      "iou": 0.34469849246231155,
+      "dice": 0.5126777406154823,
+      "instrument_coverage_pct": 11.498697916666668
+    },
+    {
+      "frame": "R001_ch1_video_01_00-57-14-18.jpg",
+      "iou": 0.3732761087267525,
+      "dice": 0.5436286357196433,
+      "instrument_coverage_pct": 5.894205729166667
+    },
+    {
+      "frame": "R001_ch1_video_01_00-57-14-23.jpg",
+      "iou": 0.3684273244555665,
+      "dice": 0.538468237035747,
+      "instrument_coverage_pct": 5.649088541666666
+    },
+    {
+      "frame": "R001_ch1_video_01_00-57-36-10.jpg",
+      "iou": 0.7335356699954311,
+      "dice": 0.8462885219977786,
+      "instrument_coverage_pct": 8.3515625
+    },
+    {
+      "frame": "R001_ch1_video_01_00-57-58-10.jpg",
+      "iou": 0.8740622621679411,
+      "dice": 0.9327995977644988,
+      "instrument_coverage_pct": 16.354817708333332
+    },
+    {
+      "frame": "R001_ch1_video_01_01-01-36-19.jpg",
+      "iou": 0.6699745906267646,
+      "dice": 0.8023769875148984,
+      "instrument_coverage_pct": 18.280924479166664
+    },
+    {
+      "frame": "R001_ch1_video_01_01-01-38-16.jpg",
+      "iou": 0.7251383878163642,
+      "dice": 0.8406727169687827,
+      "instrument_coverage_pct": 18.704752604166668
+    },
+    {
+      "frame": "R001_ch1_video_01_01-02-30-09.jpg",
+      "iou": 0.4302462261816382,
+      "dice": 0.6016393797175422,
+      "instrument_coverage_pct": 9.173502604166666
+    },
+    {
+      "frame": "R001_ch1_video_01_01-02-45-09.jpg",
+      "iou": 0.6141512189016674,
+      "dice": 0.7609587152801709,
+      "instrument_coverage_pct": 19.480143229166664
+    },
+    {
+      "frame": "R001_ch1_video_01_01-10-06-16.jpg",
+      "iou": 0.11762554851292052,
+      "dice": 0.2104918747955066,
+      "instrument_coverage_pct": 2.5686848958333335
+    },
+    {
+      "frame": "R001_ch1_video_01_01-10-49-01.jpg",
+      "iou": 0.5568344642201618,
+      "dice": 0.7153419030957633,
+      "instrument_coverage_pct": 18.197591145833332
+    },
+    {
+      "frame": "R001_ch1_video_01_01-10-53-01.jpg",
+      "iou": 0.571742053324539,
+      "dice": 0.7275265710619547,
+      "instrument_coverage_pct": 17.3359375
+    },
+    {
+      "frame": "R001_ch1_video_01_01-11-41-09.jpg",
+      "iou": 0.7673630286987488,
+      "dice": 0.8683705794883951,
+      "instrument_coverage_pct": 14.046875
+    },
+    {
+      "frame": "R001_ch1_video_01_01-11-51-01.jpg",
+      "iou": 0.5211322603861998,
+      "dice": 0.6851899390443401,
+      "instrument_coverage_pct": 40.6611328125
+    },
+    {
+      "frame": "R001_ch1_video_01_01-12-00-18.jpg",
+      "iou": 0.4837086942572987,
+      "dice": 0.6520265010638482,
+      "instrument_coverage_pct": 23.375325520833336
+    },
+    {
+      "frame": "R001_ch1_video_01_01-12-18-09.jpg",
+      "iou": 0.10705170621041686,
+      "dice": 0.1933996499167485,
+      "instrument_coverage_pct": 20.3603515625
+    },
+    {
+      "frame": "R001_ch1_video_01_01-12-47-27.jpg",
+      "iou": 0.36774261406133135,
+      "dice": 0.537736574528987,
+      "instrument_coverage_pct": 26.364583333333336
+    },
+    {
+      "frame": "R001_ch1_video_01_01-13-08-07.jpg",
+      "iou": 0.41619276543354633,
+      "dice": 0.5877628746481206,
+      "instrument_coverage_pct": 4.9814453125
+    },
+    {
+      "frame": "R001_ch1_video_03_00-02-38-16.jpg",
+      "iou": 0.7401309122125118,
+      "dice": 0.8506611853374443,
+      "instrument_coverage_pct": 24.9560546875
+    },
+    {
+      "frame": "R001_ch1_video_03_00-02-59-26.jpg",
+      "iou": 0.5921334301297444,
+      "dice": 0.7438238767230595,
+      "instrument_coverage_pct": 14.284830729166668
+    },
+    {
+      "frame": "R001_ch1_video_03_00-15-41-20.jpg",
+      "iou": 0.755582456771745,
+      "dice": 0.860776950529739,
+      "instrument_coverage_pct": 16.260416666666664
+    },
+    {
+      "frame": "R001_ch1_video_03_00-16-24-08.jpg",
+      "iou": 0.6131770518514625,
+      "dice": 0.760210481729469,
+      "instrument_coverage_pct": 17.075520833333332
+    },
+    {
+      "frame": "R001_ch1_video_03_00-18-42-07.jpg",
+      "iou": 0.7655433455433456,
+      "dice": 0.8672042490214249,
+      "instrument_coverage_pct": 22.804036458333332
+    },
+    {
+      "frame": "R001_ch1_video_03_00-22-26-24.jpg",
+      "iou": 0.786068335361874,
+      "dice": 0.8802220159203586,
+      "instrument_coverage_pct": 15.631184895833334
+    },
+    {
+      "frame": "R001_ch1_video_03_00-29-08-10.jpg",
+      "iou": 0.6137681453247912,
+      "dice": 0.7606645937372405,
+      "instrument_coverage_pct": 27.29296875
+    },
+    {
+      "frame": "R001_ch1_video_03_00-29-13-03.jpg",
+      "iou": 0.737208509809649,
+      "dice": 0.8487277211074992,
+      "instrument_coverage_pct": 18.541341145833336
+    },
+    {
+      "frame": "R001_ch1_video_03_00-34-03-20.jpg",
+      "iou": 0.7759354205301625,
+      "dice": 0.8738329238329239,
+      "instrument_coverage_pct": 21.87109375
+    },
+    {
+      "frame": "R001_ch1_video_03_00-44-45-21.jpg",
+      "iou": 0.6031285517736436,
+      "dice": 0.7524394111830445,
+      "instrument_coverage_pct": 7.892578124999999
+    },
+    {
+      "frame": "R001_ch1_video_03_00-46-32-02.jpg",
+      "iou": 0.6410625106297447,
+      "dice": 0.7812773815468396,
+      "instrument_coverage_pct": 15.972330729166668
+    },
+    {
+      "frame": "R001_ch1_video_03_00-47-29-14.jpg",
+      "iou": 0.3926537305274665,
+      "dice": 0.5638928355561138,
+      "instrument_coverage_pct": 21.789388020833332
+    },
+    {
+      "frame": "R001_ch1_video_03_00-49-15-14.jpg",
+      "iou": 0.5416369945855517,
+      "dice": 0.7026777334584702,
+      "instrument_coverage_pct": 17.23046875
+    },
+    {
+      "frame": "R001_ch1_video_03_00-50-00-09.jpg",
+      "iou": 0.1621232034595328,
+      "dice": 0.27901207544416473,
+      "instrument_coverage_pct": 40.861653645833336
+    },
+    {
+      "frame": "R001_ch1_video_03_00-50-18-04.jpg",
+      "iou": 0.27980041921079013,
+      "dice": 0.43725633311377354,
+      "instrument_coverage_pct": 27.722005208333332
+    },
+    {
+      "frame": "R001_ch1_video_03_00-51-13-12.jpg",
+      "iou": 0.4145871928586969,
+      "dice": 0.5861599694266566,
+      "instrument_coverage_pct": 46.822265625
+    },
+    {
+      "frame": "R001_ch1_video_03_00-51-20-17.jpg",
+      "iou": 0.1431173091048125,
+      "dice": 0.2503982888980821,
+      "instrument_coverage_pct": 29.799153645833332
+    },
+    {
+      "frame": "R001_ch1_video_03_00-51-57-23.jpg",
+      "iou": 0.34562240868264815,
+      "dice": 0.5136989492037507,
+      "instrument_coverage_pct": 35.647786458333336
+    },
+    {
+      "frame": "R001_ch1_video_03_00-52-00-17.jpg",
+      "iou": 0.27099522516618296,
+      "dice": 0.42642996574711794,
+      "instrument_coverage_pct": 34.710611979166664
+    },
+    {
+      "frame": "R001_ch1_video_03_00-54-02-24.jpg",
+      "iou": 0.47808281118790774,
+      "dice": 0.6468958404349232,
+      "instrument_coverage_pct": 20.3837890625
+    },
+    {
+      "frame": "R001_ch1_video_03_00-54-11-02.jpg",
+      "iou": 0.5946013157597269,
+      "dice": 0.7457679984121133,
+      "instrument_coverage_pct": 10.876953125
+    },
+    {
+      "frame": "R001_ch1_video_03_00-54-16-13.jpg",
+      "iou": 0.6757102792342398,
+      "dice": 0.8064762597780608,
+      "instrument_coverage_pct": 11.784830729166666
+    },
+    {
+      "frame": "R001_ch1_video_03_00-55-04-15.jpg",
+      "iou": 0.5524986735315502,
+      "dice": 0.7117541328067644,
+      "instrument_coverage_pct": 9.8779296875
+    },
+    {
+      "frame": "R001_ch1_video_03_00-55-04-24.jpg",
+      "iou": 0.5605835240274599,
+      "dice": 0.7184280948715129,
+      "instrument_coverage_pct": 10.361328125
+    },
+    {
+      "frame": "R001_ch1_video_03_00-55-11-00.jpg",
+      "iou": 0.6285438071899099,
+      "dice": 0.771908995527086,
+      "instrument_coverage_pct": 12.73828125
+    },
+    {
+      "frame": "R001_ch1_video_03_00-55-30-07.jpg",
+      "iou": 0.4846102183563484,
+      "dice": 0.6528450530171795,
+      "instrument_coverage_pct": 11.771158854166666
+    },
+    {
+      "frame": "R001_ch1_video_03_00-55-37-23.jpg",
+      "iou": 0.47196355935052275,
+      "dice": 0.6412707112922933,
+      "instrument_coverage_pct": 14.314453125000002
+    },
+    {
+      "frame": "R001_ch1_video_03_00-55-41-26.jpg",
+      "iou": 0.5515568619016895,
+      "dice": 0.7109721537703302,
+      "instrument_coverage_pct": 20.841145833333332
+    },
+    {
+      "frame": "R001_ch1_video_03_00-55-41-29.jpg",
+      "iou": 0.5780226840297512,
+      "dice": 0.7325910962872488,
+      "instrument_coverage_pct": 19.812825520833332
+    },
+    {
+      "frame": "R001_ch1_video_03_00-57-53-26.jpg",
+      "iou": 0.53010391198044,
+      "dice": 0.6928992309997004,
+      "instrument_coverage_pct": 21.334635416666668
+    },
+    {
+      "frame": "R001_ch1_video_03_01-00-36-26.jpg",
+      "iou": 0.7015608535300316,
+      "dice": 0.8246085963656068,
+      "instrument_coverage_pct": 24.773763020833332
+    },
+    {
+      "frame": "R001_ch1_video_03_01-01-48-04.jpg",
+      "iou": 0.5680959086866291,
+      "dice": 0.7245678093279923,
+      "instrument_coverage_pct": 12.783203125
+    },
+    {
+      "frame": "R001_ch1_video_03_01-02-04-18.jpg",
+      "iou": 0.5557549921471842,
+      "dice": 0.7144505336025382,
+      "instrument_coverage_pct": 10.6083984375
+    },
+    {
+      "frame": "R001_ch1_video_03_01-03-57-01.jpg",
+      "iou": 0.04489415199935112,
+      "dice": 0.0859305259072385,
+      "instrument_coverage_pct": 48.1220703125
+    },
+    {
+      "frame": "R001_ch1_video_03_01-04-03-09.jpg",
+      "iou": 0.2830958615295678,
+      "dice": 0.4412700095409732,
+      "instrument_coverage_pct": 6.4677734375
+    },
+    {
+      "frame": "R001_ch1_video_03_01-04-06-10.jpg",
+      "iou": 0.5359477124183006,
+      "dice": 0.6978723404255319,
+      "instrument_coverage_pct": 8.072591145833332
+    },
+    {
+      "frame": "R001_ch1_video_03_01-05-12-22.jpg",
+      "iou": 0.5237071172555043,
+      "dice": 0.6874117884266415,
+      "instrument_coverage_pct": 3.1748046875
+    },
+    {
+      "frame": "R001_ch1_video_03_01-06-12-11.jpg",
+      "iou": 0.5329807692307692,
+      "dice": 0.6953521921846578,
+      "instrument_coverage_pct": 4.860677083333333
+    },
+    {
+      "frame": "R001_ch1_video_03_01-11-19-11.jpg",
+      "iou": 0.6786228539782168,
+      "dice": 0.8085471401392265,
+      "instrument_coverage_pct": 13.905598958333334
+    },
+    {
+      "frame": "R001_ch1_video_03_01-11-20-17.jpg",
+      "iou": 0.6977282672112018,
+      "dice": 0.8219551746727236,
+      "instrument_coverage_pct": 14.723958333333334
+    },
+    {
+      "frame": "R001_ch1_video_03_01-11-30-19.jpg",
+      "iou": 0.580755528905506,
+      "dice": 0.7347822206354874,
+      "instrument_coverage_pct": 8.617838541666668
+    },
+    {
+      "frame": "R001_ch1_video_03_01-11-31-05.jpg",
+      "iou": 0.6568548925377119,
+      "dice": 0.7928936873061274,
+      "instrument_coverage_pct": 9.157877604166668
+    },
+    {
+      "frame": "R001_ch1_video_03_01-11-36-12.jpg",
+      "iou": 0.7104609439690864,
+      "dice": 0.8307245441342586,
+      "instrument_coverage_pct": 11.193359375
+    },
+    {
+      "frame": "R001_ch1_video_03_01-11-44-17.jpg",
+      "iou": 0.657089951682435,
+      "dice": 0.7930649160177393,
+      "instrument_coverage_pct": 18.3359375
+    },
+    {
+      "frame": "R001_ch1_video_03_01-11-46-17.jpg",
+      "iou": 0.675152655072387,
+      "dice": 0.8060789600613589,
+      "instrument_coverage_pct": 20.235677083333332
+    },
+    {
+      "frame": "R001_ch1_video_03_01-11-51-25.jpg",
+      "iou": 0.5407214156079855,
+      "dice": 0.7019067952587793,
+      "instrument_coverage_pct": 18.167317708333332
+    },
+    {
+      "frame": "R001_ch1_video_03_01-11-57-19.jpg",
+      "iou": 0.5191167650053703,
+      "dice": 0.6834455085531692,
+      "instrument_coverage_pct": 20.397135416666668
+    },
+    {
+      "frame": "R001_ch1_video_03_01-12-03-10.jpg",
+      "iou": 0.4680285471092778,
+      "dice": 0.637628672863183,
+      "instrument_coverage_pct": 23.859049479166668
+    },
+    {
+      "frame": "R001_ch1_video_03_01-12-25-26.jpg",
+      "iou": 0.4143316323751067,
+      "dice": 0.5859044977722995,
+      "instrument_coverage_pct": 16.359700520833336
+    },
+    {
+      "frame": "R001_ch1_video_03_01-12-31-28.jpg",
+      "iou": 0.6741537236160892,
+      "dice": 0.8053665731005281,
+      "instrument_coverage_pct": 25.882486979166668
+    },
+    {
+      "frame": "R001_ch1_video_03_01-12-41-02.jpg",
+      "iou": 0.7579060385216033,
+      "dice": 0.8622827635986748,
+      "instrument_coverage_pct": 28.135416666666668
+    },
+    {
+      "frame": "R001_ch1_video_03_01-12-55-02.jpg",
+      "iou": 0.7172238770870895,
+      "dice": 0.8353294950728376,
+      "instrument_coverage_pct": 24.477213541666668
+    },
+    {
+      "frame": "R001_ch1_video_03_01-13-02-01.jpg",
+      "iou": 0.19108774920680022,
+      "dice": 0.3208625885608416,
+      "instrument_coverage_pct": 33.781575520833336
+    },
+    {
+      "frame": "R001_ch1_video_03_01-13-15-02.jpg",
+      "iou": 0.1557722560606672,
+      "dice": 0.2695552782891695,
+      "instrument_coverage_pct": 32.103515625
+    },
+    {
+      "frame": "R001_ch1_video_03_01-13-30-01.jpg",
+      "iou": 0.2811081429452093,
+      "dice": 0.43885154347540795,
+      "instrument_coverage_pct": 34.675455729166664
+    },
+    {
+      "frame": "R001_ch1_video_03_01-14-08-01.jpg",
+      "iou": 0.2434304585086889,
+      "dice": 0.39154655870445343,
+      "instrument_coverage_pct": 11.604166666666666
+    },
+    {
+      "frame": "R001_ch1_video_03_01-14-08-12.jpg",
+      "iou": 0.24387527839643652,
+      "dice": 0.39212175470008953,
+      "instrument_coverage_pct": 12.097981770833334
+    },
+    {
+      "frame": "R001_ch1_video_03_01-14-19-12.jpg",
+      "iou": 0.24252508164314973,
+      "dice": 0.3903745449104783,
+      "instrument_coverage_pct": 51.66536458333333
+    },
+    {
+      "frame": "R001_ch1_video_03_01-14-35-01.jpg",
+      "iou": 0.17084818471438035,
+      "dice": 0.2918366137383686,
+      "instrument_coverage_pct": 51.546223958333336
+    },
+    {
+      "frame": "R001_ch1_video_03_01-14-53-11.jpg",
+      "iou": 0.1708437946361241,
+      "dice": 0.2918302089805568,
+      "instrument_coverage_pct": 36.033528645833336
+    },
+    {
+      "frame": "R001_ch1_video_03_01-15-00-09.jpg",
+      "iou": 0.7397724650799566,
+      "dice": 0.8504243858646862,
+      "instrument_coverage_pct": 15.5478515625
+    },
+    {
+      "frame": "R001_ch1_video_03_01-15-20-19.jpg",
+      "iou": 0.03235157458199547,
+      "dice": 0.06267549811234566,
+      "instrument_coverage_pct": 46.93912760416667
+    },
+    {
+      "frame": "R005_ch1_video_01_00-03-28-01.jpg",
+      "iou": 0.6361951613990161,
+      "dice": 0.7776519285817253,
+      "instrument_coverage_pct": 14.380533854166666
+    },
+    {
+      "frame": "R005_ch1_video_01_00-08-59-06.jpg",
+      "iou": 0.05514308191562592,
+      "dice": 0.10452247256459843,
+      "instrument_coverage_pct": 13.239908854166666
+    },
+    {
+      "frame": "R005_ch1_video_01_00-13-08-24.jpg",
+      "iou": 0.07017797415039022,
+      "dice": 0.13115196882295063,
+      "instrument_coverage_pct": 15.766276041666666
+    },
+    {
+      "frame": "R005_ch1_video_01_00-13-13-05.jpg",
+      "iou": 0.3443433544303797,
+      "dice": 0.5122848315433279,
+      "instrument_coverage_pct": 18.736979166666668
+    },
+    {
+      "frame": "R005_ch1_video_01_00-16-59-15.jpg",
+      "iou": 0.5662952832076856,
+      "dice": 0.7231015623668922,
+      "instrument_coverage_pct": 23.4287109375
+    },
+    {
+      "frame": "R005_ch1_video_01_00-19-26-06.jpg",
+      "iou": 0.5893755824790308,
+      "dice": 0.741644189046558,
+      "instrument_coverage_pct": 8.3095703125
+    },
+    {
+      "frame": "R005_ch1_video_01_00-20-10-19.jpg",
+      "iou": 0.050039568141993104,
+      "dice": 0.09530987147567459,
+      "instrument_coverage_pct": 1.91796875
+    },
+    {
+      "frame": "R005_ch1_video_01_00-20-12-00.jpg",
+      "iou": 0.33575926426063596,
+      "dice": 0.5027242157238326,
+      "instrument_coverage_pct": 10.4287109375
+    },
+    {
+      "frame": "R005_ch1_video_01_00-20-14-19.jpg",
+      "iou": 0.4286749060618407,
+      "dice": 0.6001014005957285,
+      "instrument_coverage_pct": 4.846028645833334
+    },
+    {
+      "frame": "R005_ch1_video_01_00-20-17-20.jpg",
+      "iou": 0.664976116058265,
+      "dice": 0.7987815676690397,
+      "instrument_coverage_pct": 8.453450520833334
+    },
+    {
+      "frame": "R005_ch1_video_01_00-20-20-00.jpg",
+      "iou": 0.5642956882325562,
+      "dice": 0.7214693391760665,
+      "instrument_coverage_pct": 6.958658854166666
+    },
+    {
+      "frame": "R005_ch1_video_01_00-20-23-19.jpg",
+      "iou": 0.02030192608016658,
+      "dice": 0.03979591836734694,
+      "instrument_coverage_pct": 2.5013020833333335
+    },
+    {
+      "frame": "R005_ch1_video_01_00-20-40-00.jpg",
+      "iou": 0.4952644616057118,
+      "dice": 0.6624439680374196,
+      "instrument_coverage_pct": 3.6318359375
+    },
+    {
+      "frame": "R005_ch1_video_01_00-22-00-06.jpg",
+      "iou": 0.5686334321073732,
+      "dice": 0.7250048615162374,
+      "instrument_coverage_pct": 6.028645833333333
+    },
+    {
+      "frame": "R005_ch1_video_01_00-22-15-07.jpg",
+      "iou": 0.854799436114315,
+      "dice": 0.9217162993159677,
+      "instrument_coverage_pct": 18.875325520833332
+    },
+    {
+      "frame": "R005_ch1_video_01_00-22-18-08.jpg",
+      "iou": 0.28399970547087844,
+      "dice": 0.44236724394999427,
+      "instrument_coverage_pct": 8.675455729166668
+    },
+    {
+      "frame": "R005_ch1_video_01_00-22-32-09.jpg",
+      "iou": 0.7137603157517043,
+      "dice": 0.8329756608217744,
+      "instrument_coverage_pct": 6.744466145833333
+    },
+    {
+      "frame": "R005_ch1_video_01_00-22-36-07.jpg",
+      "iou": 0.7264106795399128,
+      "dice": 0.841527092190487,
+      "instrument_coverage_pct": 12.927408854166666
+    },
+    {
+      "frame": "R005_ch1_video_01_00-22-57-00.jpg",
+      "iou": 0.22099740811291885,
+      "dice": 0.3619948849104859,
+      "instrument_coverage_pct": 11.556640625
+    },
+    {
+      "frame": "R005_ch1_video_01_00-23-03-00.jpg",
+      "iou": 0.42877876840140994,
+      "dice": 0.600203163546655,
+      "instrument_coverage_pct": 13.418294270833334
+    },
+    {
+      "frame": "R005_ch1_video_01_00-23-03-09.jpg",
+      "iou": 0.48628016604516994,
+      "dice": 0.6543586830457525,
+      "instrument_coverage_pct": 11.490885416666668
+    },
+    {
+      "frame": "R005_ch1_video_01_00-23-08-13.jpg",
+      "iou": 0.48349524439245206,
+      "dice": 0.6518325504851373,
+      "instrument_coverage_pct": 33.837565104166664
+    },
+    {
+      "frame": "R005_ch1_video_01_00-23-18-13.jpg",
+      "iou": 0.482084905194142,
+      "dice": 0.6505496459813043,
+      "instrument_coverage_pct": 10.138671875
+    },
+    {
+      "frame": "R005_ch1_video_01_00-24-18-18.jpg",
+      "iou": 0.7270933468251961,
+      "dice": 0.8419850011717834,
+      "instrument_coverage_pct": 11.62890625
+    },
+    {
+      "frame": "R005_ch1_video_01_00-24-56-18.jpg",
+      "iou": 0.6284488887869544,
+      "dice": 0.7718374130306188,
+      "instrument_coverage_pct": 12.075846354166666
+    },
+    {
+      "frame": "R005_ch1_video_01_00-30-11-19.jpg",
+      "iou": 0.5442523337051606,
+      "dice": 0.7048748728769259,
+      "instrument_coverage_pct": 21.911783854166668
+    },
+    {
+      "frame": "R005_ch1_video_01_00-33-18-09.jpg",
+      "iou": 0.5908827953256971,
+      "dice": 0.7428363636363636,
+      "instrument_coverage_pct": 16.5322265625
+    },
+    {
+      "frame": "R005_ch1_video_01_00-33-22-10.jpg",
+      "iou": 0.44770403915953516,
+      "dice": 0.6185021621124298,
+      "instrument_coverage_pct": 9.672526041666666
+    },
+    {
+      "frame": "R005_ch1_video_01_00-33-44-08.jpg",
+      "iou": 0.6646056097938943,
+      "dice": 0.7985142016626791,
+      "instrument_coverage_pct": 17.48046875
+    },
+    {
+      "frame": "R005_ch1_video_01_00-34-00-14.jpg",
+      "iou": 0.6652330441926209,
+      "dice": 0.7989669031761923,
+      "instrument_coverage_pct": 12.059895833333334
+    },
+    {
+      "frame": "R005_ch1_video_01_00-34-04-18.jpg",
+      "iou": 0.650232032803791,
+      "dice": 0.7880492195985657,
+      "instrument_coverage_pct": 12.06640625
+    },
+    {
+      "frame": "R005_ch1_video_01_00-35-13-17.jpg",
+      "iou": 0.37829013127207306,
+      "dice": 0.5489267066331464,
+      "instrument_coverage_pct": 9.626302083333334
+    },
+    {
+      "frame": "R005_ch1_video_01_00-37-09-21.jpg",
+      "iou": 0.7427367568860512,
+      "dice": 0.8523797457662908,
+      "instrument_coverage_pct": 15.303059895833334
+    },
+    {
+      "frame": "R005_ch1_video_01_00-37-10-21.jpg",
+      "iou": 0.7287817707547373,
+      "dice": 0.8431159826917561,
+      "instrument_coverage_pct": 13.078124999999998
+    },
+    {
+      "frame": "R005_ch1_video_01_00-37-25-23.jpg",
+      "iou": 0.6003177781647223,
+      "dice": 0.7502482148928936,
+      "instrument_coverage_pct": 13.846354166666666
+    },
+    {
+      "frame": "R005_ch1_video_01_00-37-43-28.jpg",
+      "iou": 0.4718546934940891,
+      "dice": 0.6411702127659574,
+      "instrument_coverage_pct": 16.134765625
+    },
+    {
+      "frame": "R005_ch1_video_01_00-37-47-04.jpg",
+      "iou": 0.6690880534013939,
+      "dice": 0.8017408692583662,
+      "instrument_coverage_pct": 19.407877604166668
+    },
+    {
+      "frame": "R005_ch1_video_01_00-37-47-21.jpg",
+      "iou": 0.6762120317522797,
+      "dice": 0.8068335257627053,
+      "instrument_coverage_pct": 18.9384765625
+    },
+    {
+      "frame": "R005_ch1_video_01_00-38-56-22.jpg",
+      "iou": 0.3301615659468697,
+      "dice": 0.49642325323367104,
+      "instrument_coverage_pct": 24.84375
+    },
+    {
+      "frame": "R005_ch1_video_01_00-40-35-02.jpg",
+      "iou": 0.024030053759958547,
+      "dice": 0.04693232131562303,
+      "instrument_coverage_pct": 10.051432291666666
+    },
+    {
+      "frame": "R005_ch1_video_01_00-42-20-01.jpg",
+      "iou": 0.5803854487398791,
+      "dice": 0.7344859435432661,
+      "instrument_coverage_pct": 14.153971354166666
+    },
+    {
+      "frame": "R005_ch1_video_01_00-43-10-14.jpg",
+      "iou": 0.41367028493894165,
+      "dice": 0.585242951409718,
+      "instrument_coverage_pct": 1.8629557291666667
+    },
+    {
+      "frame": "R005_ch1_video_01_00-48-51-24.jpg",
+      "iou": 0.1648177496038035,
+      "dice": 0.2829931972789116,
+      "instrument_coverage_pct": 12.323567708333332
+    },
+    {
+      "frame": "R005_ch1_video_01_00-48-56-25.jpg",
+      "iou": 0.4001033858878263,
+      "dice": 0.5715340594424958,
+      "instrument_coverage_pct": 21.069661458333332
+    },
+    {
+      "frame": "R005_ch1_video_01_00-49-08-29.jpg",
+      "iou": 0.20423866348448688,
+      "dice": 0.3391996448503298,
+      "instrument_coverage_pct": 17.013346354166668
+    },
+    {
+      "frame": "R005_ch1_video_01_00-49-16-00.jpg",
+      "iou": 0.2039233125802945,
+      "dice": 0.3387646213831315,
+      "instrument_coverage_pct": 12.706380208333334
+    },
+    {
+      "frame": "R005_ch1_video_01_00-49-32-21.jpg",
+      "iou": 0.4959346533162689,
+      "dice": 0.6630432047507612,
+      "instrument_coverage_pct": 25.672526041666664
+    },
+    {
+      "frame": "R005_ch1_video_01_00-51-49-19.jpg",
+      "iou": 0.578692223927789,
+      "dice": 0.733128617670646,
+      "instrument_coverage_pct": 46.296223958333336
+    },
+    {
+      "frame": "R005_ch1_video_01_00-51-51-18.jpg",
+      "iou": 0.376534151547492,
+      "dice": 0.5470756408392693,
+      "instrument_coverage_pct": 24.338541666666664
+    },
+    {
+      "frame": "R005_ch1_video_01_00-51-53-21.jpg",
+      "iou": 0.41361671469740635,
+      "dice": 0.5851893379542327,
+      "instrument_coverage_pct": 27.677083333333336
+    },
+    {
+      "frame": "R005_ch1_video_01_00-52-06-22.jpg",
+      "iou": 0.4208767070957884,
+      "dice": 0.5924183357978223,
+      "instrument_coverage_pct": 26.926106770833336
+    },
+    {
+      "frame": "R005_ch1_video_01_00-52-11-18.jpg",
+      "iou": 0.7388457048489507,
+      "dice": 0.8498116915015556,
+      "instrument_coverage_pct": 32.85221354166667
+    },
+    {
+      "frame": "R005_ch1_video_01_01-00-20-19.jpg",
+      "iou": 0.46750883759617384,
+      "dice": 0.6371461971731198,
+      "instrument_coverage_pct": 3.3352864583333335
+    },
+    {
+      "frame": "R005_ch1_video_01_01-01-32-14.jpg",
+      "iou": 0.33927185493544065,
+      "dice": 0.5066512130232068,
+      "instrument_coverage_pct": 8.059895833333334
+    },
+    {
+      "frame": "R005_ch1_video_01_01-05-24-10.jpg",
+      "iou": 0.38281044028473504,
+      "dice": 0.5536701620591039,
+      "instrument_coverage_pct": 11.001627604166666
+    },
+    {
+      "frame": "R005_ch1_video_01_01-09-09-29.jpg",
+      "iou": 0.47031256127691284,
+      "dice": 0.6397450088686769,
+      "instrument_coverage_pct": 16.232096354166668
+    },
+    {
+      "frame": "R005_ch1_video_01_01-12-59-27.jpg",
+      "iou": 0.5899447273780503,
+      "dice": 0.7420946366493101,
+      "instrument_coverage_pct": 11.555013020833334
+    },
+    {
+      "frame": "R005_ch1_video_01_01-13-56-28.jpg",
+      "iou": 0.7323421556122449,
+      "dice": 0.8454936609834104,
+      "instrument_coverage_pct": 28.919921875
+    },
+    {
+      "frame": "R005_ch1_video_03_00-00-18-04.jpg",
+      "iou": 0.5645595736145338,
+      "dice": 0.7216849816849816,
+      "instrument_coverage_pct": 11.501627604166668
+    },
+    {
+      "frame": "R005_ch1_video_03_00-00-18-15.jpg",
+      "iou": 0.4886985122576204,
+      "dice": 0.6565446371226719,
+      "instrument_coverage_pct": 10.112630208333332
+    },
+    {
+      "frame": "R005_ch1_video_03_00-00-19-15.jpg",
+      "iou": 0.654913912388559,
+      "dice": 0.7914779221878837,
+      "instrument_coverage_pct": 13.730143229166666
+    },
+    {
+      "frame": "R005_ch1_video_03_00-00-20-05.jpg",
+      "iou": 0.5840737302744994,
+      "dice": 0.7374325059645892,
+      "instrument_coverage_pct": 14.561523437500002
+    },
+    {
+      "frame": "R005_ch1_video_03_00-00-20-28.jpg",
+      "iou": 0.5480535756246573,
+      "dice": 0.7080550495851042,
+      "instrument_coverage_pct": 14.641927083333334
+    },
+    {
+      "frame": "R005_ch1_video_03_00-00-21-05.jpg",
+      "iou": 0.6740342996534336,
+      "dice": 0.8052813491252543,
+      "instrument_coverage_pct": 16.0029296875
+    },
+    {
+      "frame": "R005_ch1_video_03_00-00-22-05.jpg",
+      "iou": 0.5899064999436746,
+      "dice": 0.7420643917923138,
+      "instrument_coverage_pct": 10.329427083333332
+    },
+    {
+      "frame": "R005_ch1_video_03_00-00-28-06.jpg",
+      "iou": 0.32227687983134223,
+      "dice": 0.4874574829931973,
+      "instrument_coverage_pct": 8.987955729166666
+    },
+    {
+      "frame": "R005_ch1_video_03_00-00-29-03.jpg",
+      "iou": 0.3185826310480591,
+      "dice": 0.48321982035337085,
+      "instrument_coverage_pct": 9.718424479166666
+    },
+    {
+      "frame": "R005_ch1_video_03_00-00-29-06.jpg",
+      "iou": 0.31785714285714284,
+      "dice": 0.4823848238482385,
+      "instrument_coverage_pct": 9.6767578125
+    },
+    {
+      "frame": "R005_ch1_video_03_00-01-11-00.jpg",
+      "iou": 0.704950671579698,
+      "dice": 0.8269455337690632,
+      "instrument_coverage_pct": 19.923828125
+    },
+    {
+      "frame": "R005_ch1_video_03_00-01-29-00.jpg",
+      "iou": 0.6707324871311187,
+      "dice": 0.8029202667661777,
+      "instrument_coverage_pct": 18.109700520833332
+    },
+    {
+      "frame": "R005_ch1_video_03_00-02-12-15.jpg",
+      "iou": 0.7750811395600433,
+      "dice": 0.8732909412266623,
+      "instrument_coverage_pct": 22.050130208333332
+    },
+    {
+      "frame": "R005_ch1_video_03_00-05-34-14.jpg",
+      "iou": 0.7379302905360053,
+      "dice": 0.8492058565921144,
+      "instrument_coverage_pct": 23.0576171875
+    },
+    {
+      "frame": "R005_ch1_video_03_00-06-16-24.jpg",
+      "iou": 0.5744349181605611,
+      "dice": 0.7297029702970297,
+      "instrument_coverage_pct": 1.4918619791666667
+    },
+    {
+      "frame": "R005_ch1_video_03_00-07-50-05.jpg",
+      "iou": 0.3096613284326595,
+      "dice": 0.47288764157562396,
+      "instrument_coverage_pct": 4.7314453125
+    },
+    {
+      "frame": "R005_ch1_video_03_00-07-58-05.jpg",
+      "iou": 0.5915238954012624,
+      "dice": 0.743342776203966,
+      "instrument_coverage_pct": 3.9746093750000004
+    },
+    {
+      "frame": "R005_ch1_video_03_00-08-00-28.jpg",
+      "iou": 0.2503154114906832,
+      "dice": 0.4004036248617391,
+      "instrument_coverage_pct": 12.02734375
+    },
+    {
+      "frame": "R005_ch1_video_03_00-08-16-03.jpg",
+      "iou": 0.30077470355731223,
+      "dice": 0.46245472445730124,
+      "instrument_coverage_pct": 27.5458984375
+    },
+    {
+      "frame": "R005_ch1_video_03_00-08-16-15.jpg",
+      "iou": 0.2854565738564884,
+      "dice": 0.4441325824023636,
+      "instrument_coverage_pct": 24.197265625
+    },
+    {
+      "frame": "R005_ch1_video_03_00-08-18-00.jpg",
+      "iou": 0.004004778811691262,
+      "dice": 0.007977609063636516,
+      "instrument_coverage_pct": 19.279622395833336
+    },
+    {
+      "frame": "R005_ch1_video_03_00-08-24-03.jpg",
+      "iou": 0.2703831795864197,
+      "dice": 0.4256718507158517,
+      "instrument_coverage_pct": 45.2890625
+    },
+    {
+      "frame": "R005_ch1_video_03_00-08-34-06.jpg",
+      "iou": 0.19907295639998068,
+      "dice": 0.3320447773214142,
+      "instrument_coverage_pct": 29.943684895833332
+    },
+    {
+      "frame": "R005_ch1_video_03_00-08-34-12.jpg",
+      "iou": 0.21520776406294168,
+      "dice": 0.35419089710785456,
+      "instrument_coverage_pct": 30.177408854166664
+    },
+    {
+      "frame": "R005_ch1_video_03_00-09-05-16.jpg",
+      "iou": 0.08073021149767869,
+      "dice": 0.1493993794913951,
+      "instrument_coverage_pct": 19.718424479166664
+    },
+    {
+      "frame": "R005_ch1_video_03_00-09-09-17.jpg",
+      "iou": 0.11742738589211618,
+      "dice": 0.21017452655031563,
+      "instrument_coverage_pct": 24.0712890625
+    },
+    {
+      "frame": "R005_ch1_video_03_00-10-04-28.jpg",
+      "iou": 0.11565543413652782,
+      "dice": 0.2073318169709637,
+      "instrument_coverage_pct": 11.502604166666666
+    },
+    {
+      "frame": "R005_ch1_video_03_00-10-06-24.jpg",
+      "iou": 0.017945706081962935,
+      "dice": 0.03525867042759151,
+      "instrument_coverage_pct": 3.588216145833333
+    },
+    {
+      "frame": "R005_ch1_video_03_00-10-09-08.jpg",
+      "iou": 0.23499498159919704,
+      "dice": 0.3805602210543425,
+      "instrument_coverage_pct": 2.236653645833333
+    },
+    {
+      "frame": "R005_ch1_video_03_00-10-19-19.jpg",
+      "iou": 0.2798868000808571,
+      "dice": 0.43736180428327753,
+      "instrument_coverage_pct": 4.46875
+    },
+    {
+      "frame": "R005_ch1_video_03_00-10-46-28.jpg",
+      "iou": 0.35345955374663857,
+      "dice": 0.5223053068238264,
+      "instrument_coverage_pct": 11.533854166666666
+    },
+    {
+      "frame": "R005_ch1_video_03_00-11-20-28.jpg",
+      "iou": 0.04492973075285099,
+      "dice": 0.08599569795086608,
+      "instrument_coverage_pct": 24.94140625
+    },
+    {
+      "frame": "R005_ch1_video_03_00-11-30-29.jpg",
+      "iou": 0.06232094463801781,
+      "dice": 0.1173297861678769,
+      "instrument_coverage_pct": 32.058919270833336
+    },
+    {
+      "frame": "R005_ch1_video_03_00-12-15-04.jpg",
+      "iou": 0.009869548331086792,
+      "dice": 0.019546184648100807,
+      "instrument_coverage_pct": 10.4375
+    },
+    {
+      "frame": "R005_ch1_video_03_00-18-52-00.jpg",
+      "iou": 0.46842734885432963,
+      "dice": 0.6379986714627697,
+      "instrument_coverage_pct": 15.2138671875
+    },
+    {
+      "frame": "R005_ch1_video_03_00-18-54-00.jpg",
+      "iou": 0.6371267068478224,
+      "dice": 0.778347459830482,
+      "instrument_coverage_pct": 15.3193359375
+    },
+    {
+      "frame": "R005_ch1_video_03_00-18-54-17.jpg",
+      "iou": 0.6236728813268614,
+      "dice": 0.7682247926900121,
+      "instrument_coverage_pct": 14.834309895833334
+    },
+    {
+      "frame": "R005_ch1_video_03_00-19-00-02.jpg",
+      "iou": 0.6004685059864654,
+      "dice": 0.7503659131566108,
+      "instrument_coverage_pct": 14.4951171875
+    },
+    {
+      "frame": "R005_ch1_video_03_00-19-05-02.jpg",
+      "iou": 0.7544391775518603,
+      "dice": 0.8600345765244511,
+      "instrument_coverage_pct": 19.937174479166668
+    },
+    {
+      "frame": "R005_ch1_video_03_00-19-10-11.jpg",
+      "iou": 0.7236727511863925,
+      "dice": 0.8396869425339506,
+      "instrument_coverage_pct": 17.203450520833332
+    },
+    {
+      "frame": "R005_ch1_video_03_00-19-30-11.jpg",
+      "iou": 0.43864420476797317,
+      "dice": 0.6098022058744099,
+      "instrument_coverage_pct": 18.15625
+    },
+    {
+      "frame": "R005_ch1_video_03_00-19-41-19.jpg",
+      "iou": 0.16735888737410567,
+      "dice": 0.28673082320136883,
+      "instrument_coverage_pct": 27.755859375000004
+    },
+    {
+      "frame": "R005_ch1_video_03_00-19-46-11.jpg",
+      "iou": 0.5892944924897587,
+      "dice": 0.7415799844201072,
+      "instrument_coverage_pct": 17.388997395833332
+    },
+    {
+      "frame": "R005_ch1_video_03_00-19-47-26.jpg",
+      "iou": 0.764847217432897,
+      "dice": 0.8667574279267355,
+      "instrument_coverage_pct": 25.556640625
+    },
+    {
+      "frame": "R005_ch1_video_03_00-20-08-09.jpg",
+      "iou": 0.2166583485831531,
+      "dice": 0.3561531449407475,
+      "instrument_coverage_pct": 26.48828125
+    },
+    {
+      "frame": "R005_ch1_video_03_00-20-09-11.jpg",
+      "iou": 0.2756762230523426,
+      "dice": 0.43220406255236954,
+      "instrument_coverage_pct": 23.513020833333336
+    },
+    {
+      "frame": "R007_ch1_video_01_00-03-57-13.jpg",
+      "iou": 0.0,
+      "dice": 0.0,
+      "instrument_coverage_pct": 6.100260416666667
+    },
+    {
+      "frame": "R007_ch1_video_01_00-10-53-18.jpg",
+      "iou": NaN,
+      "dice": NaN,
+      "instrument_coverage_pct": 0.0
+    },
+    {
+      "frame": "R007_ch1_video_01_00-16-34-24.jpg",
+      "iou": 0.44290404417251156,
+      "dice": 0.6139064423047089,
+      "instrument_coverage_pct": 20.569010416666668
+    },
+    {
+      "frame": "R007_ch1_video_01_00-23-48-27.jpg",
+      "iou": 0.6708407871198568,
+      "dice": 0.8029978586723768,
+      "instrument_coverage_pct": 13.359375000000002
+    },
+    {
+      "frame": "R007_ch1_video_01_00-23-49-27.jpg",
+      "iou": 0.8151383742016873,
+      "dice": 0.8981556291103061,
+      "instrument_coverage_pct": 17.222981770833336
+    },
+    {
+      "frame": "R007_ch1_video_01_00-23-50-28.jpg",
+      "iou": 0.7725490798960751,
+      "dice": 0.8716814543057615,
+      "instrument_coverage_pct": 17.016927083333332
+    },
+    {
+      "frame": "R007_ch1_video_01_00-23-51-29.jpg",
+      "iou": 0.8081893010262768,
+      "dice": 0.8939211182895194,
+      "instrument_coverage_pct": 18.088216145833332
+    },
+    {
+      "frame": "R007_ch1_video_01_00-23-53-29.jpg",
+      "iou": 0.8422908668868851,
+      "dice": 0.9143950958300017,
+      "instrument_coverage_pct": 18.849283854166668
+    },
+    {
+      "frame": "R007_ch1_video_01_00-24-10-29.jpg",
+      "iou": 0.6362175662991775,
+      "dice": 0.7776686663231276,
+      "instrument_coverage_pct": 13.392903645833334
+    },
+    {
+      "frame": "R007_ch1_video_01_00-24-11-29.jpg",
+      "iou": 0.7936528969423924,
+      "dice": 0.8849570597469757,
+      "instrument_coverage_pct": 16.1572265625
+    },
+    {
+      "frame": "R007_ch1_video_01_00-24-13-00.jpg",
+      "iou": 0.7963890353189246,
+      "dice": 0.8866554177976671,
+      "instrument_coverage_pct": 18.08203125
+    },
+    {
+      "frame": "R007_ch1_video_01_00-24-16-00.jpg",
+      "iou": 0.7733466267863077,
+      "dice": 0.8721889055472264,
+      "instrument_coverage_pct": 15.711263020833332
+    },
+    {
+      "frame": "R007_ch1_video_01_00-26-35-00.jpg",
+      "iou": 0.8526322218150727,
+      "dice": 0.9204549200593374,
+      "instrument_coverage_pct": 19.081705729166668
+    },
+    {
+      "frame": "R007_ch1_video_01_00-26-47-00.jpg",
+      "iou": 0.8580737670007667,
+      "dice": 0.9236164701747416,
+      "instrument_coverage_pct": 19.916341145833332
+    },
+    {
+      "frame": "R007_ch1_video_01_00-28-11-00.jpg",
+      "iou": 0.706765899864682,
+      "dice": 0.8281931340680251,
+      "instrument_coverage_pct": 14.549479166666668
+    },
+    {
+      "frame": "R007_ch1_video_01_00-28-14-25.jpg",
+      "iou": 0.6837393063675902,
+      "dice": 0.8121676601381398,
+      "instrument_coverage_pct": 14.5927734375
+    },
+    {
+      "frame": "R007_ch1_video_01_00-28-27-18.jpg",
+      "iou": 0.6385946972463662,
+      "dice": 0.7794419185165374,
+      "instrument_coverage_pct": 9.51953125
+    },
+    {
+      "frame": "R007_ch1_video_01_00-28-28-05.jpg",
+      "iou": 0.6578853018659101,
+      "dice": 0.7936439283531569,
+      "instrument_coverage_pct": 16.070963541666668
+    },
+    {
+      "frame": "R007_ch1_video_01_00-28-31-18.jpg",
+      "iou": 0.6604496751396329,
+      "dice": 0.7955070063584956,
+      "instrument_coverage_pct": 15.824544270833332
+    },
+    {
+      "frame": "R007_ch1_video_01_00-28-57-05.jpg",
+      "iou": 0.7892089011925043,
+      "dice": 0.8821875418420935,
+      "instrument_coverage_pct": 22.084635416666668
+    },
+    {
+      "frame": "R007_ch1_video_01_00-30-43-10.jpg",
+      "iou": 0.19369322334760364,
+      "dice": 0.32452764170748777,
+      "instrument_coverage_pct": 2.4934895833333335
+    },
+    {
+      "frame": "R007_ch1_video_01_00-31-06-04.jpg",
+      "iou": 0.7464515392518741,
+      "dice": 0.8548207865780586,
+      "instrument_coverage_pct": 6.982747395833333
+    },
+    {
+      "frame": "R007_ch1_video_01_00-32-32-06.jpg",
+      "iou": 0.2663923633969717,
+      "dice": 0.42071062823278665,
+      "instrument_coverage_pct": 9.887369791666668
+    },
+    {
+      "frame": "R007_ch1_video_01_00-32-50-06.jpg",
+      "iou": 0.7730935745209825,
+      "dice": 0.8720279466692453,
+      "instrument_coverage_pct": 15.004231770833334
+    },
+    {
+      "frame": "R007_ch1_video_01_00-34-14-04.jpg",
+      "iou": 0.7461541617098084,
+      "dice": 0.8546257576469483,
+      "instrument_coverage_pct": 7.836588541666667
+    },
+    {
+      "frame": "R007_ch1_video_01_00-34-47-04.jpg",
+      "iou": 0.6460211681693454,
+      "dice": 0.7849487973326983,
+      "instrument_coverage_pct": 10.066080729166666
+    },
+    {
+      "frame": "R007_ch1_video_01_00-35-26-14.jpg",
+      "iou": 0.16506941334527542,
+      "dice": 0.28336408364083643,
+      "instrument_coverage_pct": 3.012369791666667
+    },
+    {
+      "frame": "R007_ch1_video_01_00-35-55-14.jpg",
+      "iou": 0.38023127753303965,
+      "dice": 0.5509674845401955,
+      "instrument_coverage_pct": 2.1380208333333335
+    },
+    {
+      "frame": "R007_ch1_video_01_00-37-28-14.jpg",
+      "iou": 0.5452260793167563,
+      "dice": 0.705691013910192,
+      "instrument_coverage_pct": 10.720703125
+    },
+    {
+      "frame": "R007_ch1_video_01_00-37-31-14.jpg",
+      "iou": 0.48619949749665303,
+      "dice": 0.6542856437720576,
+      "instrument_coverage_pct": 10.2255859375
+    },
+    {
+      "frame": "R007_ch1_video_01_00-37-32-21.jpg",
+      "iou": 0.15284811927388608,
+      "dice": 0.26516609901772054,
+      "instrument_coverage_pct": 10.356119791666666
+    },
+    {
+      "frame": "R007_ch1_video_01_00-37-34-27.jpg",
+      "iou": 0.22487014394932078,
+      "dice": 0.3671738511386638,
+      "instrument_coverage_pct": 14.8134765625
+    },
+    {
+      "frame": "R007_ch1_video_01_00-37-49-04.jpg",
+      "iou": 0.666798810703667,
+      "dice": 0.8000951361636341,
+      "instrument_coverage_pct": 15.189127604166666
+    },
+    {
+      "frame": "R007_ch1_video_01_00-38-32-23.jpg",
+      "iou": 0.40233100233100233,
+      "dice": 0.5738031914893617,
+      "instrument_coverage_pct": 14.161783854166668
+    },
+    {
+      "frame": "R007_ch1_video_01_00-41-17-00.jpg",
+      "iou": 0.5831775700934579,
+      "dice": 0.7367178276269185,
+      "instrument_coverage_pct": 1.1901041666666667
+    },
+    {
+      "frame": "R007_ch1_video_01_00-43-14-17.jpg",
+      "iou": 0.7156497733201631,
+      "dice": 0.834260913211001,
+      "instrument_coverage_pct": 12.069010416666668
+    },
+    {
+      "frame": "R007_ch1_video_01_00-46-44-27.jpg",
+      "iou": 0.5085856079404466,
+      "dice": 0.6742548851898151,
+      "instrument_coverage_pct": 3.2470703125
+    },
+    {
+      "frame": "R007_ch1_video_01_00-47-01-28.jpg",
+      "iou": 0.38154362416107385,
+      "dice": 0.5523439397619626,
+      "instrument_coverage_pct": 14.347005208333332
+    },
+    {
+      "frame": "R007_ch1_video_01_00-47-06-28.jpg",
+      "iou": 0.4918236364530566,
+      "dice": 0.6593589542828414,
+      "instrument_coverage_pct": 50.8427734375
+    },
+    {
+      "frame": "R007_ch1_video_01_00-47-12-28.jpg",
+      "iou": 0.1615051168610627,
+      "dice": 0.27809626409141625,
+      "instrument_coverage_pct": 35.673828125
+    },
+    {
+      "frame": "R007_ch1_video_01_00-47-17-03.jpg",
+      "iou": 0.22306062697864845,
+      "dice": 0.3647580864894321,
+      "instrument_coverage_pct": 13.104817708333332
+    },
+    {
+      "frame": "R007_ch1_video_01_00-47-18-01.jpg",
+      "iou": 0.2332743090307183,
+      "dice": 0.37830076783819216,
+      "instrument_coverage_pct": 16.8046875
+    },
+    {
+      "frame": "R007_ch1_video_01_00-47-24-03.jpg",
+      "iou": 0.2867516826071555,
+      "dice": 0.445698554714384,
+      "instrument_coverage_pct": 17.857096354166664
+    },
+    {
+      "frame": "R007_ch1_video_01_00-47-30-03.jpg",
+      "iou": 0.4824922479917312,
+      "dice": 0.6509204330010397,
+      "instrument_coverage_pct": 16.8515625
+    },
+    {
+      "frame": "R007_ch1_video_01_00-47-54-03.jpg",
+      "iou": 0.3010340542931154,
+      "dice": 0.4627612218139437,
+      "instrument_coverage_pct": 14.271484374999998
+    },
+    {
+      "frame": "R007_ch1_video_01_00-49-32-03.jpg",
+      "iou": 0.7490569663137243,
+      "dice": 0.856526666358296,
+      "instrument_coverage_pct": 31.6240234375
+    },
+    {
+      "frame": "R007_ch1_video_01_00-49-51-06.jpg",
+      "iou": 0.6135781858653311,
+      "dice": 0.7605186922334115,
+      "instrument_coverage_pct": 22.466796875
+    },
+    {
+      "frame": "R007_ch1_video_01_00-53-06-06.jpg",
+      "iou": 0.6977594667160448,
+      "dice": 0.8219768234492161,
+      "instrument_coverage_pct": 19.110677083333332
+    },
+    {
+      "frame": "R007_ch1_video_01_00-56-24-06.jpg",
+      "iou": 0.7336729568773768,
+      "dice": 0.846379882626582,
+      "instrument_coverage_pct": 19.197916666666668
+    },
+    {
+      "frame": "R007_ch1_video_01_00-56-38-06.jpg",
+      "iou": 0.8388529789139855,
+      "dice": 0.9123654675311852,
+      "instrument_coverage_pct": 24.374348958333332
+    },
+    {
+      "frame": "R007_ch1_video_01_00-57-11-03.jpg",
+      "iou": 0.582308509554511,
+      "dice": 0.7360239877853608,
+      "instrument_coverage_pct": 21.482096354166664
+    },
+    {
+      "frame": "R007_ch1_video_01_00-57-43-00.jpg",
+      "iou": 0.334875667930386,
+      "dice": 0.5017331216315942,
+      "instrument_coverage_pct": 10.888997395833332
+    },
+    {
+      "frame": "R007_ch1_video_01_00-58-29-28.jpg",
+      "iou": 0.5527624581445736,
+      "dice": 0.7119729811153218,
+      "instrument_coverage_pct": 12.4873046875
+    },
+    {
+      "frame": "R007_ch1_video_01_01-02-22-22.jpg",
+      "iou": 0.6716822858640802,
+      "dice": 0.8036004108482763,
+      "instrument_coverage_pct": 21.033203125
+    },
+    {
+      "frame": "R007_ch1_video_01_01-04-58-26.jpg",
+      "iou": 0.5339038630728625,
+      "dice": 0.6961373211529638,
+      "instrument_coverage_pct": 16.7841796875
+    },
+    {
+      "frame": "R007_ch1_video_01_01-06-25-06.jpg",
+      "iou": 0.5797844208829678,
+      "dice": 0.7340044796225001,
+      "instrument_coverage_pct": 23.924153645833332
+    },
+    {
+      "frame": "R007_ch1_video_01_01-09-17-26.jpg",
+      "iou": 0.3917453396641233,
+      "dice": 0.5629554897718071,
+      "instrument_coverage_pct": 8.857421875
+    },
+    {
+      "frame": "R007_ch1_video_01_01-09-48-27.jpg",
+      "iou": 0.6787888032949432,
+      "dice": 0.8086649159950206,
+      "instrument_coverage_pct": 16.273763020833336
+    },
+    {
+      "frame": "R007_ch1_video_01_01-12-31-06.jpg",
+      "iou": 0.629530385791336,
+      "dice": 0.7726525277227305,
+      "instrument_coverage_pct": 14.513020833333334
+    },
+    {
+      "frame": "R007_ch1_video_01_01-14-13-06.jpg",
+      "iou": 0.5030966883349541,
+      "dice": 0.6694136075733842,
+      "instrument_coverage_pct": 14.21484375
+    },
+    {
+      "frame": "R007_ch1_video_01_01-15-29-06.jpg",
+      "iou": 0.676094315283072,
+      "dice": 0.8067497265735764,
+      "instrument_coverage_pct": 28.565755208333332
+    },
+    {
+      "frame": "R007_ch1_video_04_00-00-08-10.jpg",
+      "iou": 0.6657468092445671,
+      "dice": 0.7993373369227583,
+      "instrument_coverage_pct": 13.6142578125
+    },
+    {
+      "frame": "R007_ch1_video_04_00-00-31-15.jpg",
+      "iou": 0.7033240085568537,
+      "dice": 0.8258252746084958,
+      "instrument_coverage_pct": 15.312500000000002
+    },
+    {
+      "frame": "R007_ch1_video_04_00-00-32-15.jpg",
+      "iou": 0.6375235552763819,
+      "dice": 0.7786435232912181,
+      "instrument_coverage_pct": 12.637369791666666
+    },
+    {
+      "frame": "R007_ch1_video_04_00-00-33-15.jpg",
+      "iou": 0.7130087485736021,
+      "dice": 0.8324636393915843,
+      "instrument_coverage_pct": 17.223307291666668
+    },
+    {
+      "frame": "R007_ch1_video_04_00-00-34-15.jpg",
+      "iou": 0.7498906285214302,
+      "dice": 0.8570714264068608,
+      "instrument_coverage_pct": 19.779622395833332
+    },
+    {
+      "frame": "R007_ch1_video_04_00-00-35-16.jpg",
+      "iou": 0.7013114269990202,
+      "dice": 0.8244362741230492,
+      "instrument_coverage_pct": 18.210286458333332
+    },
+    {
+      "frame": "R007_ch1_video_04_00-00-36-19.jpg",
+      "iou": 0.6836462548928548,
+      "dice": 0.8121020112224955,
+      "instrument_coverage_pct": 17.995768229166668
+    },
+    {
+      "frame": "R007_ch1_video_04_00-00-37-21.jpg",
+      "iou": 0.6027551184204766,
+      "dice": 0.75214873625173,
+      "instrument_coverage_pct": 14.562174479166668
+    },
+    {
+      "frame": "R007_ch1_video_04_00-00-38-21.jpg",
+      "iou": 0.6232071760924833,
+      "dice": 0.767871390998552,
+      "instrument_coverage_pct": 9.820638020833334
+    },
+    {
+      "frame": "R007_ch1_video_04_00-00-39-14.jpg",
+      "iou": 0.6159518220831258,
+      "dice": 0.7623393391630964,
+      "instrument_coverage_pct": 9.9150390625
+    },
+    {
+      "frame": "R007_ch1_video_04_00-00-39-21.jpg",
+      "iou": 0.6171106699293596,
+      "dice": 0.763226266952177,
+      "instrument_coverage_pct": 10.007486979166668
+    },
+    {
+      "frame": "R007_ch1_video_04_00-00-40-21.jpg",
+      "iou": 0.6594563930544594,
+      "dice": 0.7947860465807584,
+      "instrument_coverage_pct": 10.202473958333332
+    },
+    {
+      "frame": "R007_ch1_video_04_00-00-41-21.jpg",
+      "iou": 0.6592914694973782,
+      "dice": 0.7946662555880992,
+      "instrument_coverage_pct": 8.180989583333332
+    },
+    {
+      "frame": "R007_ch1_video_04_00-00-42-22.jpg",
+      "iou": 0.6064069380483378,
+      "dice": 0.7549854569043085,
+      "instrument_coverage_pct": 8.021809895833334
+    },
+    {
+      "frame": "R007_ch1_video_04_00-00-43-22.jpg",
+      "iou": 0.6302627625121031,
+      "dice": 0.7732038994019824,
+      "instrument_coverage_pct": 8.034505208333332
+    },
+    {
+      "frame": "R007_ch1_video_04_00-00-44-04.jpg",
+      "iou": 0.5915208188538573,
+      "dice": 0.743340346976855,
+      "instrument_coverage_pct": 8.37890625
+    },
+    {
+      "frame": "R007_ch1_video_04_00-00-44-22.jpg",
+      "iou": 0.5843400305188199,
+      "dice": 0.7376447217930453,
+      "instrument_coverage_pct": 8.2392578125
+    },
+    {
+      "frame": "R007_ch1_video_04_00-00-45-14.jpg",
+      "iou": 0.6110840666541846,
+      "dice": 0.7585998512458163,
+      "instrument_coverage_pct": 6.961588541666666
+    },
+    {
+      "frame": "R007_ch1_video_04_00-05-41-22.jpg",
+      "iou": 0.7973542236346168,
+      "dice": 0.8872532894736842,
+      "instrument_coverage_pct": 14.801106770833334
+    },
+    {
+      "frame": "R007_ch1_video_04_00-07-46-22.jpg",
+      "iou": 0.3478472664593248,
+      "dice": 0.5161523491798721,
+      "instrument_coverage_pct": 4.984049479166667
+    },
+    {
+      "frame": "R007_ch1_video_04_00-07-50-18.jpg",
+      "iou": 0.1807425395953168,
+      "dice": 0.30615063578087703,
+      "instrument_coverage_pct": 33.72265625
+    },
+    {
+      "frame": "R007_ch1_video_04_00-08-01-25.jpg",
+      "iou": 0.3218021760256093,
+      "dice": 0.48691427788869746,
+      "instrument_coverage_pct": 26.590494791666668
+    },
+    {
+      "frame": "R007_ch1_video_04_00-08-41-00.jpg",
+      "iou": 0.26140326788411367,
+      "dice": 0.4144642312883703,
+      "instrument_coverage_pct": 43.3857421875
+    },
+    {
+      "frame": "R007_ch1_video_04_00-08-56-05.jpg",
+      "iou": 0.24548756252998014,
+      "dice": 0.39420315371326076,
+      "instrument_coverage_pct": 21.7041015625
+    },
+    {
+      "frame": "R007_ch1_video_04_00-09-01-05.jpg",
+      "iou": 0.20664119176566922,
+      "dice": 0.3425064437975844,
+      "instrument_coverage_pct": 44.34993489583333
+    },
+    {
+      "frame": "R007_ch1_video_04_00-09-13-19.jpg",
+      "iou": 0.23664400980256162,
+      "dice": 0.3827196960915913,
+      "instrument_coverage_pct": 70.3564453125
+    },
+    {
+      "frame": "R007_ch1_video_04_00-09-52-05.jpg",
+      "iou": 0.8565952639468282,
+      "dice": 0.9227592901705911,
+      "instrument_coverage_pct": 73.83756510416667
+    },
+    {
+      "frame": "R007_ch1_video_04_00-10-00-05.jpg",
+      "iou": 0.042000698348903666,
+      "dice": 0.0806154898273209,
+      "instrument_coverage_pct": 45.6806640625
+    },
+    {
+      "frame": "R007_ch1_video_04_00-10-10-05.jpg",
+      "iou": 0.6754698439995087,
+      "dice": 0.8063049853372434,
+      "instrument_coverage_pct": 3.863606770833333
+    },
+    {
+      "frame": "R007_ch1_video_04_00-10-17-24.jpg",
+      "iou": 0.6835165340041119,
+      "dice": 0.812010479491308,
+      "instrument_coverage_pct": 21.096028645833336
+    },
+    {
+      "frame": "R007_ch1_video_04_00-10-30-24.jpg",
+      "iou": 0.6329488173710741,
+      "dice": 0.7752218693419608,
+      "instrument_coverage_pct": 10.334635416666666
+    },
+    {
+      "frame": "R007_ch1_video_04_00-10-35-28.jpg",
+      "iou": 0.44705235170074265,
+      "dice": 0.6178799974656276,
+      "instrument_coverage_pct": 14.6416015625
+    },
+    {
+      "frame": "R007_ch1_video_04_00-11-23-28.jpg",
+      "iou": 0.7313457633376408,
+      "dice": 0.8448292407263267,
+      "instrument_coverage_pct": 14.849609375
+    },
+    {
+      "frame": "R007_ch1_video_04_00-13-55-05.jpg",
+      "iou": 0.5094225372913898,
+      "dice": 0.6749899709401876,
+      "instrument_coverage_pct": 20.296223958333336
+    },
+    {
+      "frame": "R007_ch1_video_04_00-13-58-05.jpg",
+      "iou": 0.36980429303064843,
+      "dice": 0.5399374128291979,
+      "instrument_coverage_pct": 19.559244791666668
+    },
+    {
+      "frame": "R007_ch1_video_04_00-14-01-05.jpg",
+      "iou": 0.44001467082339996,
+      "dice": 0.6111252610666803,
+      "instrument_coverage_pct": 24.842447916666664
+    },
+    {
+      "frame": "R007_ch1_video_04_00-14-02-16.jpg",
+      "iou": 0.33875383721894964,
+      "dice": 0.5060733763014378,
+      "instrument_coverage_pct": 18.9423828125
+    },
+    {
+      "frame": "R007_ch1_video_04_00-14-06-05.jpg",
+      "iou": 0.43620349129629404,
+      "dice": 0.6074396754217382,
+      "instrument_coverage_pct": 24.559895833333336
+    },
+    {
+      "frame": "R007_ch1_video_04_00-14-11-05.jpg",
+      "iou": 0.5408896942771965,
+      "dice": 0.7020485584218513,
+      "instrument_coverage_pct": 16.747395833333336
+    },
+    {
+      "frame": "R007_ch1_video_04_00-14-16-05.jpg",
+      "iou": 0.48018103753541075,
+      "dice": 0.6488139293217007,
+      "instrument_coverage_pct": 25.255533854166668
+    },
+    {
+      "frame": "R007_ch1_video_04_00-14-19-16.jpg",
+      "iou": 0.5826661786906995,
+      "dice": 0.7363096356462546,
+      "instrument_coverage_pct": 13.76953125
+    },
+    {
+      "frame": "R007_ch1_video_04_00-14-25-05.jpg",
+      "iou": 0.5594849928935708,
+      "dice": 0.7175253310459444,
+      "instrument_coverage_pct": 20.056966145833332
+    },
+    {
+      "frame": "R007_ch1_video_04_00-14-38-12.jpg",
+      "iou": 0.3438358451334821,
+      "dice": 0.5117229851825081,
+      "instrument_coverage_pct": 19.743815104166668
+    },
+    {
+      "frame": "R007_ch1_video_04_00-15-04-12.jpg",
+      "iou": 0.6946894157618732,
+      "dice": 0.819842750300727,
+      "instrument_coverage_pct": 18.013020833333336
+    },
+    {
+      "frame": "R007_ch1_video_04_00-15-09-12.jpg",
+      "iou": 0.4574151683114776,
+      "dice": 0.6277074347200965,
+      "instrument_coverage_pct": 18.470703125
+    },
+    {
+      "frame": "R007_ch1_video_04_00-15-13-12.jpg",
+      "iou": 0.2670518482094732,
+      "dice": 0.4215326288136605,
+      "instrument_coverage_pct": 33.958333333333336
+    },
+    {
+      "frame": "R007_ch1_video_04_00-15-15-13.jpg",
+      "iou": 0.19302134127034387,
+      "dice": 0.3235840543553267,
+      "instrument_coverage_pct": 14.808919270833334
+    },
+    {
+      "frame": "R007_ch1_video_04_00-15-20-16.jpg",
+      "iou": 0.1748513543272407,
+      "dice": 0.2976569821930647,
+      "instrument_coverage_pct": 24.262369791666664
+    },
+    {
+      "frame": "R007_ch1_video_04_00-15-25-12.jpg",
+      "iou": 0.27280911062906726,
+      "dice": 0.4286724668308437,
+      "instrument_coverage_pct": 29.765625
+    },
+    {
+      "frame": "R007_ch1_video_04_00-15-34-16.jpg",
+      "iou": 0.5082491002601228,
+      "dice": 0.673959096242745,
+      "instrument_coverage_pct": 27.282552083333332
+    },
+    {
+      "frame": "R007_ch1_video_04_00-15-54-18.jpg",
+      "iou": 0.42030916257459316,
+      "dice": 0.5918558770862241,
+      "instrument_coverage_pct": 29.305664062499996
+    },
+    {
+      "frame": "R007_ch1_video_04_00-16-42-12.jpg",
+      "iou": 0.36639611334147903,
+      "dice": 0.5362956023718024,
+      "instrument_coverage_pct": 17.7431640625
+    },
+    {
+      "frame": "R007_ch1_video_04_00-16-54-22.jpg",
+      "iou": 0.2549714710152267,
+      "dice": 0.4063382744612736,
+      "instrument_coverage_pct": 17.6474609375
+    },
+    {
+      "frame": "R007_ch1_video_04_00-17-04-22.jpg",
+      "iou": 0.20499392630584423,
+      "dice": 0.34024059678756247,
+      "instrument_coverage_pct": 11.947916666666666
+    },
+    {
+      "frame": "R007_ch1_video_04_00-17-11-29.jpg",
+      "iou": 0.44911190557257974,
+      "dice": 0.6198443389299525,
+      "instrument_coverage_pct": 15.718424479166668
+    },
+    {
+      "frame": "R007_ch1_video_04_00-18-17-18.jpg",
+      "iou": 0.1881422324460986,
+      "dice": 0.3166998483990575,
+      "instrument_coverage_pct": 23.890299479166664
+    },
+    {
+      "frame": "R007_ch1_video_04_00-18-52-12.jpg",
+      "iou": 0.35204034958253794,
+      "dice": 0.5207542063241464,
+      "instrument_coverage_pct": 51.61653645833333
+    },
+    {
+      "frame": "R007_ch1_video_04_00-19-41-18.jpg",
+      "iou": 0.7293120223735742,
+      "dice": 0.8434707131366079,
+      "instrument_coverage_pct": 61.157877604166664
+    },
+    {
+      "frame": "R007_ch1_video_04_00-20-04-19.jpg",
+      "iou": 0.3496011361194105,
+      "dice": 0.5180806784508788,
+      "instrument_coverage_pct": 76.78841145833334
+    },
+    {
+      "frame": "R010_ch1_video_01_00-00-03-06.jpg",
+      "iou": 0.5195858981533296,
+      "dice": 0.6838519609648315,
+      "instrument_coverage_pct": 9.100260416666666
+    },
+    {
+      "frame": "R010_ch1_video_01_00-00-12-06.jpg",
+      "iou": 0.6359245283018868,
+      "dice": 0.777449713969367,
+      "instrument_coverage_pct": 1.5836588541666665
+    },
+    {
+      "frame": "R010_ch1_video_01_00-00-18-06.jpg",
+      "iou": 0.4984456389515601,
+      "dice": 0.665283579189853,
+      "instrument_coverage_pct": 17.187825520833332
+    },
+    {
+      "frame": "R010_ch1_video_01_00-00-18-25.jpg",
+      "iou": 0.48442105807519265,
+      "dice": 0.6526733846033252,
+      "instrument_coverage_pct": 13.7060546875
+    },
+    {
+      "frame": "R010_ch1_video_01_00-00-19-06.jpg",
+      "iou": 0.40282089949436706,
+      "dice": 0.574301252055141,
+      "instrument_coverage_pct": 2.9850260416666665
+    },
+    {
+      "frame": "R010_ch1_video_01_00-00-22-20.jpg",
+      "iou": 0.5396651020340224,
+      "dice": 0.7010162162162162,
+      "instrument_coverage_pct": 7.5419921875
+    },
+    {
+      "frame": "R010_ch1_video_01_00-00-22-25.jpg",
+      "iou": 0.3890496230054357,
+      "dice": 0.5601666298482028,
+      "instrument_coverage_pct": 6.8232421875
+    },
+    {
+      "frame": "R010_ch1_video_01_00-00-27-25.jpg",
+      "iou": 0.03193980455212464,
+      "dice": 0.061902456734842064,
+      "instrument_coverage_pct": 9.403645833333334
+    },
+    {
+      "frame": "R010_ch1_video_01_00-00-29-20.jpg",
+      "iou": 0.030960897989391882,
+      "dice": 0.060062215841110315,
+      "instrument_coverage_pct": 0.65234375
+    },
+    {
+      "frame": "R010_ch1_video_01_00-00-32-25.jpg",
+      "iou": 0.31022604951560817,
+      "dice": 0.47354584291817287,
+      "instrument_coverage_pct": 6.444986979166667
+    },
+    {
+      "frame": "R010_ch1_video_01_00-00-57-20.jpg",
+      "iou": 0.6118940818984228,
+      "dice": 0.7592236844467585,
+      "instrument_coverage_pct": 17.6162109375
+    },
+    {
+      "frame": "R010_ch1_video_01_00-01-44-20.jpg",
+      "iou": 0.4687207203653112,
+      "dice": 0.6382707261714501,
+      "instrument_coverage_pct": 20.3623046875
+    },
+    {
+      "frame": "R010_ch1_video_01_00-01-46-27.jpg",
+      "iou": 0.6218569405641241,
+      "dice": 0.7668456138280927,
+      "instrument_coverage_pct": 13.341145833333334
+    },
+    {
+      "frame": "R010_ch1_video_01_00-01-47-20.jpg",
+      "iou": 0.510148160721647,
+      "dice": 0.6756266358366653,
+      "instrument_coverage_pct": 8.288736979166666
+    },
+    {
+      "frame": "R010_ch1_video_01_00-01-52-02.jpg",
+      "iou": 0.7782768476929359,
+      "dice": 0.8753157290470723,
+      "instrument_coverage_pct": 17.3564453125
+    },
+    {
+      "frame": "R010_ch1_video_01_00-01-57-02.jpg",
+      "iou": 0.030573960245868923,
+      "dice": 0.05933384972889233,
+      "instrument_coverage_pct": 1.4283854166666667
+    },
+    {
+      "frame": "R010_ch1_video_01_00-02-03-20.jpg",
+      "iou": 0.02011142818317706,
+      "dice": 0.03942986545890502,
+      "instrument_coverage_pct": 1.3177083333333335
+    },
+    {
+      "frame": "R010_ch1_video_01_00-02-05-08.jpg",
+      "iou": 0.7676143162780578,
+      "dice": 0.8685314541855146,
+      "instrument_coverage_pct": 15.439453125
+    },
+    {
+      "frame": "R010_ch1_video_01_00-02-30-20.jpg",
+      "iou": 0.44504863471229344,
+      "dice": 0.6159635378651485,
+      "instrument_coverage_pct": 7.754557291666667
+    },
+    {
+      "frame": "R010_ch1_video_01_00-02-40-20.jpg",
+      "iou": 0.6549771479490644,
+      "dice": 0.7915240990013026,
+      "instrument_coverage_pct": 17.631184895833332
+    },
+    {
+      "frame": "R010_ch1_video_01_00-03-08-20.jpg",
+      "iou": 0.542100670774936,
+      "dice": 0.7030678100963663,
+      "instrument_coverage_pct": 11.349934895833332
+    },
+    {
+      "frame": "R010_ch1_video_01_00-05-33-20.jpg",
+      "iou": 0.552923865578128,
+      "dice": 0.712106855763059,
+      "instrument_coverage_pct": 12.900390625
+    },
+    {
+      "frame": "R010_ch1_video_01_00-05-42-15.jpg",
+      "iou": 0.4596694340772336,
+      "dice": 0.6298267585055312,
+      "instrument_coverage_pct": 8.681966145833334
+    },
+    {
+      "frame": "R010_ch1_video_01_00-06-53-11.jpg",
+      "iou": 0.6336165482941165,
+      "dice": 0.7757224900246789,
+      "instrument_coverage_pct": 13.385091145833334
+    },
+    {
+      "frame": "R010_ch1_video_01_00-12-29-05.jpg",
+      "iou": 0.6508953268306886,
+      "dice": 0.7885361552028218,
+      "instrument_coverage_pct": 5.8154296875
+    },
+    {
+      "frame": "R010_ch1_video_01_00-12-34-05.jpg",
+      "iou": 0.3152536806961852,
+      "dice": 0.479380799800258,
+      "instrument_coverage_pct": 3.9580078125
+    },
+    {
+      "frame": "R010_ch1_video_01_00-15-27-24.jpg",
+      "iou": 0.7070961517847572,
+      "dice": 0.8284198298326583,
+      "instrument_coverage_pct": 15.4990234375
+    },
+    {
+      "frame": "R010_ch1_video_01_00-16-38-12.jpg",
+      "iou": 0.5057025611999434,
+      "dice": 0.671716412299827,
+      "instrument_coverage_pct": 11.3857421875
+    },
+    {
+      "frame": "R010_ch1_video_01_00-17-39-14.jpg",
+      "iou": 0.5820509682748494,
+      "dice": 0.7358182257674644,
+      "instrument_coverage_pct": 12.674153645833334
+    },
+    {
+      "frame": "R010_ch1_video_01_00-18-00-14.jpg",
+      "iou": 0.727880651528783,
+      "dice": 0.8425126479479628,
+      "instrument_coverage_pct": 20.109375
+    },
+    {
+      "frame": "R010_ch1_video_01_00-19-41-12.jpg",
+      "iou": 0.15153736883104982,
+      "dice": 0.26319140469558294,
+      "instrument_coverage_pct": 6.790690104166666
+    },
+    {
+      "frame": "R010_ch1_video_01_00-19-46-02.jpg",
+      "iou": 0.2842372313436408,
+      "dice": 0.4426553356442655,
+      "instrument_coverage_pct": 6.524088541666667
+    },
+    {
+      "frame": "R010_ch1_video_01_00-20-00-01.jpg",
+      "iou": 0.277713796847751,
+      "dice": 0.4347042311555201,
+      "instrument_coverage_pct": 9.863932291666666
+    },
+    {
+      "frame": "R010_ch1_video_01_00-20-19-02.jpg",
+      "iou": 0.017508778774873196,
+      "dice": 0.034414993049896946,
+      "instrument_coverage_pct": 6.669921875
+    },
+    {
+      "frame": "R010_ch1_video_01_00-20-39-02.jpg",
+      "iou": 0.6565781160684738,
+      "dice": 0.7926920073370503,
+      "instrument_coverage_pct": 10.72265625
+    },
+    {
+      "frame": "R010_ch1_video_01_00-22-07-14.jpg",
+      "iou": 0.5022435166172332,
+      "dice": 0.6686579253784235,
+      "instrument_coverage_pct": 18.4833984375
+    },
+    {
+      "frame": "R010_ch1_video_01_00-32-06-23.jpg",
+      "iou": 0.6894025422176636,
+      "dice": 0.8161495262256336,
+      "instrument_coverage_pct": 8.791666666666668
+    },
+    {
+      "frame": "R010_ch1_video_01_00-32-07-14.jpg",
+      "iou": 0.6853146853146853,
+      "dice": 0.8132780082987552,
+      "instrument_coverage_pct": 12.698893229166666
+    },
+    {
+      "frame": "R010_ch1_video_01_00-32-19-22.jpg",
+      "iou": 0.43973959188139394,
+      "dice": 0.6108599004445795,
+      "instrument_coverage_pct": 5.797200520833334
+    },
+    {
+      "frame": "R010_ch1_video_01_00-32-23-23.jpg",
+      "iou": 0.8023362161641769,
+      "dice": 0.8903291283484825,
+      "instrument_coverage_pct": 19.575846354166668
+    },
+    {
+      "frame": "R010_ch1_video_01_00-33-02-23.jpg",
+      "iou": 0.8265193162842186,
+      "dice": 0.9050211611948884,
+      "instrument_coverage_pct": 15.8896484375
+    },
+    {
+      "frame": "R010_ch1_video_01_00-33-07-16.jpg",
+      "iou": 0.8306693552353317,
+      "dice": 0.9075034253015609,
+      "instrument_coverage_pct": 11.313802083333334
+    },
+    {
+      "frame": "R010_ch1_video_01_00-33-19-16.jpg",
+      "iou": 0.6057494194983157,
+      "dice": 0.7544756512352594,
+      "instrument_coverage_pct": 8.775065104166666
+    },
+    {
+      "frame": "R010_ch1_video_01_00-33-24-17.jpg",
+      "iou": 0.7845646761807917,
+      "dice": 0.8792785004126223,
+      "instrument_coverage_pct": 17.049153645833336
+    },
+    {
+      "frame": "R010_ch1_video_01_00-37-40-25.jpg",
+      "iou": 0.24301607745603127,
+      "dice": 0.39101035274361107,
+      "instrument_coverage_pct": 12.118815104166666
+    },
+    {
+      "frame": "R010_ch1_video_01_00-37-51-25.jpg",
+      "iou": 0.4842560855167606,
+      "dice": 0.6525236315243557,
+      "instrument_coverage_pct": 9.203776041666668
+    },
+    {
+      "frame": "R010_ch1_video_01_00-38-04-25.jpg",
+      "iou": 0.4393446141737917,
+      "dice": 0.6104786996072973,
+      "instrument_coverage_pct": 6.388671875
+    },
+    {
+      "frame": "R010_ch1_video_01_00-38-19-25.jpg",
+      "iou": 0.7279418725740794,
+      "dice": 0.8425536577682203,
+      "instrument_coverage_pct": 11.6025390625
+    },
+    {
+      "frame": "R010_ch1_video_01_00-40-03-25.jpg",
+      "iou": 0.7173347135745711,
+      "dice": 0.8354046627072068,
+      "instrument_coverage_pct": 17.8642578125
+    },
+    {
+      "frame": "R010_ch1_video_01_00-40-30-25.jpg",
+      "iou": 0.3443586656278773,
+      "dice": 0.5123017754596702,
+      "instrument_coverage_pct": 6.757161458333333
+    },
+    {
+      "frame": "R010_ch1_video_01_00-40-34-20.jpg",
+      "iou": 0.9017080493659455,
+      "dice": 0.9483138588665982,
+      "instrument_coverage_pct": 40.53190104166667
+    },
+    {
+      "frame": "R010_ch1_video_01_00-40-39-20.jpg",
+      "iou": 0.2224054364662969,
+      "dice": 0.3638816219751472,
+      "instrument_coverage_pct": 31.861979166666664
+    },
+    {
+      "frame": "R010_ch1_video_01_00-40-40-25.jpg",
+      "iou": 0.6683771404679096,
+      "dice": 0.8012302785213875,
+      "instrument_coverage_pct": 30.71484375
+    },
+    {
+      "frame": "R010_ch1_video_01_00-40-44-21.jpg",
+      "iou": 0.7312564686400331,
+      "dice": 0.8447696593612875,
+      "instrument_coverage_pct": 44.7314453125
+    },
+    {
+      "frame": "R010_ch1_video_01_00-40-52-22.jpg",
+      "iou": 0.5091986942981853,
+      "dice": 0.6747934466441813,
+      "instrument_coverage_pct": 23.940104166666668
+    },
+    {
+      "frame": "R010_ch1_video_01_00-41-03-04.jpg",
+      "iou": 0.5269984852687049,
+      "dice": 0.6902410059378274,
+      "instrument_coverage_pct": 29.038736979166668
+    },
+    {
+      "frame": "R010_ch1_video_01_00-44-49-07.jpg",
+      "iou": 0.5717384142323743,
+      "dice": 0.7275236248668099,
+      "instrument_coverage_pct": 11.462565104166666
+    },
+    {
+      "frame": "R010_ch1_video_01_00-44-54-07.jpg",
+      "iou": 0.6007331298867802,
+      "dice": 0.7505724954031158,
+      "instrument_coverage_pct": 14.698567708333332
+    },
+    {
+      "frame": "R010_ch1_video_01_00-44-55-25.jpg",
+      "iou": 0.5550178034362361,
+      "dice": 0.7138410919923525,
+      "instrument_coverage_pct": 14.762695312499998
+    },
+    {
+      "frame": "R010_ch1_video_01_00-45-05-10.jpg",
+      "iou": 0.5742674908590074,
+      "dice": 0.7295678710174663,
+      "instrument_coverage_pct": 13.90625
+    },
+    {
+      "frame": "R010_ch1_video_01_00-48-46-19.jpg",
+      "iou": 0.21176123367520105,
+      "dice": 0.34950983376971323,
+      "instrument_coverage_pct": 8.821940104166668
+    },
+    {
+      "frame": "R010_ch1_video_01_01-03-55-08.jpg",
+      "iou": 0.6617640228514808,
+      "dice": 0.7964596823030698,
+      "instrument_coverage_pct": 20.263020833333336
+    },
+    {
+      "frame": "R010_ch1_video_01_01-04-17-08.jpg",
+      "iou": 0.28623713305375525,
+      "dice": 0.44507676803604246,
+      "instrument_coverage_pct": 4.248372395833333
+    },
+    {
+      "frame": "R010_ch1_video_01_01-04-19-12.jpg",
+      "iou": 0.43720878633237187,
+      "dice": 0.6084137398687766,
+      "instrument_coverage_pct": 12.129557291666666
+    },
+    {
+      "frame": "R010_ch1_video_01_01-05-00-19.jpg",
+      "iou": 0.5399516403802824,
+      "dice": 0.7012579177446695,
+      "instrument_coverage_pct": 8.354166666666666
+    },
+    {
+      "frame": "R010_ch1_video_01_01-05-28-18.jpg",
+      "iou": 0.49936017324539816,
+      "dice": 0.6660976890756303,
+      "instrument_coverage_pct": 3.240234375
+    },
+    {
+      "frame": "R010_ch1_video_03_00-01-10-04.jpg",
+      "iou": 0.6852503962644048,
+      "dice": 0.813232737145007,
+      "instrument_coverage_pct": 31.052083333333336
+    },
+    {
+      "frame": "R010_ch1_video_03_00-01-24-05.jpg",
+      "iou": 0.6479680444598819,
+      "dice": 0.7863842343766466,
+      "instrument_coverage_pct": 27.818359375
+    },
+    {
+      "frame": "R010_ch1_video_03_00-01-29-08.jpg",
+      "iou": 0.486860264519839,
+      "dice": 0.6548836849534934,
+      "instrument_coverage_pct": 22.103841145833332
+    },
+    {
+      "frame": "R010_ch1_video_03_00-03-43-05.jpg",
+      "iou": 0.33004788624812714,
+      "dice": 0.49629474195721557,
+      "instrument_coverage_pct": 65.77604166666666
+    },
+    {
+      "frame": "R010_ch1_video_03_00-03-47-27.jpg",
+      "iou": 0.28566624144729214,
+      "dice": 0.4443863146405924,
+      "instrument_coverage_pct": 25.2060546875
+    },
+    {
+      "frame": "R010_ch1_video_03_00-03-58-27.jpg",
+      "iou": 0.10160743979799224,
+      "dice": 0.18447123018091555,
+      "instrument_coverage_pct": 25.798828125
+    },
+    {
+      "frame": "R010_ch1_video_03_00-04-03-05.jpg",
+      "iou": 0.19322469458097938,
+      "dice": 0.32386975472181867,
+      "instrument_coverage_pct": 14.601236979166668
+    },
+    {
+      "frame": "R010_ch1_video_03_00-04-04-02.jpg",
+      "iou": 0.3525152689301898,
+      "dice": 0.5212736255599121,
+      "instrument_coverage_pct": 33.570963541666664
+    },
+    {
+      "frame": "R010_ch1_video_03_00-04-11-02.jpg",
+      "iou": 0.1765547143684097,
+      "dice": 0.30012155357039494,
+      "instrument_coverage_pct": 27.429361979166668
+    },
+    {
+      "frame": "R010_ch1_video_03_00-04-22-02.jpg",
+      "iou": 0.19397374398571812,
+      "dice": 0.3249212890363833,
+      "instrument_coverage_pct": 43.4013671875
+    },
+    {
+      "frame": "R010_ch1_video_03_00-04-42-02.jpg",
+      "iou": 0.32038799811791957,
+      "dice": 0.48529371453633396,
+      "instrument_coverage_pct": 44.2412109375
+    },
+    {
+      "frame": "R010_ch1_video_03_00-05-15-22.jpg",
+      "iou": 0.38060415197503794,
+      "dice": 0.551358840157855,
+      "instrument_coverage_pct": 66.37369791666666
+    },
+    {
+      "frame": "R010_ch1_video_03_00-05-22-02.jpg",
+      "iou": 0.5956246693197764,
+      "dice": 0.7465723998535251,
+      "instrument_coverage_pct": 70.5537109375
+    },
+    {
+      "frame": "R010_ch1_video_03_00-06-25-22.jpg",
+      "iou": 0.5777633971218145,
+      "dice": 0.7323828125,
+      "instrument_coverage_pct": 10.4873046875
+    },
+    {
+      "frame": "R010_ch1_video_03_00-06-32-22.jpg",
+      "iou": 0.3753001235460034,
+      "dice": 0.545771962236648,
+      "instrument_coverage_pct": 13.430013020833334
+    },
+    {
+      "frame": "R010_ch1_video_03_00-06-40-22.jpg",
+      "iou": 0.349399460581718,
+      "dice": 0.5178591970551019,
+      "instrument_coverage_pct": 15.6806640625
+    },
+    {
+      "frame": "R010_ch1_video_03_00-15-24-22.jpg",
+      "iou": 0.12698412698412698,
+      "dice": 0.22535211267605634,
+      "instrument_coverage_pct": 1.9140625000000002
+    },
+    {
+      "frame": "R010_ch1_video_03_00-15-35-28.jpg",
+      "iou": 0.43966765759585336,
+      "dice": 0.6107904908137872,
+      "instrument_coverage_pct": 2.4430338541666665
+    },
+    {
+      "frame": "R010_ch1_video_03_00-15-40-28.jpg",
+      "iou": 0.44725855830782074,
+      "dice": 0.6180769230769231,
+      "instrument_coverage_pct": 11.083658854166668
+    },
+    {
+      "frame": "R010_ch1_video_03_00-15-48-29.jpg",
+      "iou": 0.352778268811502,
+      "dice": 0.5215611115950867,
+      "instrument_coverage_pct": 9.131184895833332
+    },
+    {
+      "frame": "R010_ch1_video_03_00-16-02-29.jpg",
+      "iou": 0.7058929776696168,
+      "dice": 0.8275935089831037,
+      "instrument_coverage_pct": 28.07421875
+    },
+    {
+      "frame": "R010_ch1_video_03_00-16-18-29.jpg",
+      "iou": 0.34064763527907965,
+      "dice": 0.508183696170348,
+      "instrument_coverage_pct": 4.440755208333334
+    },
+    {
+      "frame": "R010_ch1_video_03_00-20-32-26.jpg",
+      "iou": 0.7929608106947585,
+      "dice": 0.8845266510733074,
+      "instrument_coverage_pct": 21.569661458333332
+    },
+    {
+      "frame": "R010_ch1_video_03_00-24-40-05.jpg",
+      "iou": 0.3213406200452046,
+      "dice": 0.4863857436460421,
+      "instrument_coverage_pct": 37.69889322916667
+    },
+    {
+      "frame": "R010_ch1_video_03_00-24-40-25.jpg",
+      "iou": 0.3809798984603954,
+      "dice": 0.5517529963834176,
+      "instrument_coverage_pct": 38.440104166666664
+    },
+    {
+      "frame": "R010_ch1_video_03_00-24-47-26.jpg",
+      "iou": 0.4647326475401999,
+      "dice": 0.634563103813722,
+      "instrument_coverage_pct": 50.04361979166667
+    },
+    {
+      "frame": "R010_ch1_video_03_00-24-53-26.jpg",
+      "iou": 0.4428091366806781,
+      "dice": 0.6138152655442747,
+      "instrument_coverage_pct": 49.1171875
+    },
+    {
+      "frame": "R010_ch1_video_03_00-24-58-27.jpg",
+      "iou": 0.6218562073022332,
+      "dice": 0.7668450563032562,
+      "instrument_coverage_pct": 55.631510416666664
+    },
+    {
+      "frame": "R010_ch1_video_03_00-25-04-27.jpg",
+      "iou": 0.5643390274593626,
+      "dice": 0.72150476022567,
+      "instrument_coverage_pct": 49.40494791666667
+    },
+    {
+      "frame": "R010_ch1_video_03_00-25-12-14.jpg",
+      "iou": 0.6763413369777799,
+      "dice": 0.8069255611117163,
+      "instrument_coverage_pct": 48.789388020833336
+    },
+    {
+      "frame": "R010_ch1_video_03_00-25-18-05.jpg",
+      "iou": 0.7125663920898825,
+      "dice": 0.8321620643510609,
+      "instrument_coverage_pct": 41.658854166666664
+    },
+    {
+      "frame": "R010_ch1_video_03_00-25-18-07.jpg",
+      "iou": 0.6957379196922605,
+      "dice": 0.8205724618324532,
+      "instrument_coverage_pct": 43.5146484375
+    },
+    {
+      "frame": "R010_ch1_video_03_00-25-25-05.jpg",
+      "iou": 0.37919944116598386,
+      "dice": 0.5498834031507529,
+      "instrument_coverage_pct": 44.099609375
+    },
+    {
+      "frame": "R010_ch1_video_03_00-26-28-05.jpg",
+      "iou": 0.07188394156919833,
+      "dice": 0.13412635226900202,
+      "instrument_coverage_pct": 32.331705729166664
+    },
+    {
+      "frame": "R010_ch1_video_03_00-26-28-08.jpg",
+      "iou": 0.06211230653460514,
+      "dice": 0.11695996017080597,
+      "instrument_coverage_pct": 31.726236979166668
+    },
+    {
+      "frame": "R010_ch1_video_03_00-26-34-19.jpg",
+      "iou": 0.44394758594522815,
+      "dice": 0.6149081729370584,
+      "instrument_coverage_pct": 22.637369791666668
+    },
+    {
+      "frame": "R010_ch1_video_03_00-26-35-05.jpg",
+      "iou": 0.6426975154462995,
+      "dice": 0.7824903969270166,
+      "instrument_coverage_pct": 15.065755208333334
+    },
+    {
+      "frame": "R010_ch1_video_03_00-26-39-20.jpg",
+      "iou": 0.5921489940269138,
+      "dice": 0.7438361563502065,
+      "instrument_coverage_pct": 40.302734375
+    },
+    {
+      "frame": "R010_ch1_video_03_00-26-50-20.jpg",
+      "iou": 0.5672870903433757,
+      "dice": 0.7239096064003043,
+      "instrument_coverage_pct": 14.534505208333334
+    },
+    {
+      "frame": "R010_ch1_video_03_00-26-56-20.jpg",
+      "iou": 0.27565910684297196,
+      "dice": 0.43218302658486707,
+      "instrument_coverage_pct": 19.313802083333336
+    },
+    {
+      "frame": "R010_ch1_video_03_00-27-54-26.jpg",
+      "iou": 0.39836992473695376,
+      "dice": 0.5697632903709522,
+      "instrument_coverage_pct": 25.012369791666668
+    },
+    {
+      "frame": "R010_ch1_video_03_00-28-00-28.jpg",
+      "iou": 0.004703668861712135,
+      "dice": 0.009363295880149813,
+      "instrument_coverage_pct": 10.726888020833334
+    },
+    {
+      "frame": "R010_ch1_video_03_00-28-44-24.jpg",
+      "iou": 0.6387614893577191,
+      "dice": 0.7795661461486618,
+      "instrument_coverage_pct": 29.474609375
+    },
+    {
+      "frame": "R010_ch1_video_03_00-30-00-02.jpg",
+      "iou": 0.4509382996872334,
+      "dice": 0.621581634152794,
+      "instrument_coverage_pct": 20.247395833333336
+    },
+    {
+      "frame": "R010_ch1_video_03_00-30-01-02.jpg",
+      "iou": 0.0,
+      "dice": 0.0,
+      "instrument_coverage_pct": 7.867513020833333
+    },
+    {
+      "frame": "R010_ch1_video_03_00-30-02-02.jpg",
+      "iou": 0.07558065905118919,
+      "dice": 0.14053926763216767,
+      "instrument_coverage_pct": 12.619466145833332
+    },
+    {
+      "frame": "R010_ch1_video_03_00-30-03-02.jpg",
+      "iou": 0.07256830601092897,
+      "dice": 0.13531689423272875,
+      "instrument_coverage_pct": 10.409505208333334
+    },
+    {
+      "frame": "R010_ch1_video_03_00-30-06-02.jpg",
+      "iou": 0.011887374229146382,
+      "dice": 0.023495449260254198,
+      "instrument_coverage_pct": 8.011067708333334
+    },
+    {
+      "frame": "R010_ch1_video_03_00-30-17-00.jpg",
+      "iou": 0.33363205257458645,
+      "dice": 0.5003359838727741,
+      "instrument_coverage_pct": 13.441080729166666
+    },
+    {
+      "frame": "R010_ch1_video_03_00-30-24-00.jpg",
+      "iou": 0.08891520993301748,
+      "dice": 0.1633097033119538,
+      "instrument_coverage_pct": 7.857096354166666
+    },
+    {
+      "frame": "R019_ch1_video_01_00-13-53-24.jpg",
+      "iou": 0.3481841277472243,
+      "dice": 0.5165231077583292,
+      "instrument_coverage_pct": 31.039388020833332
+    },
+    {
+      "frame": "R019_ch1_video_01_00-13-56-29.jpg",
+      "iou": 0.3793521889293382,
+      "dice": 0.5500439872775259,
+      "instrument_coverage_pct": 18.865234375
+    },
+    {
+      "frame": "R019_ch1_video_01_00-14-03-29.jpg",
+      "iou": 0.6000532421677969,
+      "dice": 0.7500415940594927,
+      "instrument_coverage_pct": 14.649088541666666
+    },
+    {
+      "frame": "R019_ch1_video_01_00-14-22-08.jpg",
+      "iou": 0.4667524992426537,
+      "dice": 0.6364434347085248,
+      "instrument_coverage_pct": 12.951171875
+    },
+    {
+      "frame": "R019_ch1_video_01_00-14-48-28.jpg",
+      "iou": 0.7823894105216993,
+      "dice": 0.877910748238452,
+      "instrument_coverage_pct": 13.4267578125
+    },
+    {
+      "frame": "R019_ch1_video_01_00-14-54-03.jpg",
+      "iou": 0.8065650969529086,
+      "dice": 0.8929266908934786,
+      "instrument_coverage_pct": 10.609375
+    },
+    {
+      "frame": "R019_ch1_video_01_00-14-55-12.jpg",
+      "iou": 0.7983774507254667,
+      "dice": 0.8878864116133137,
+      "instrument_coverage_pct": 11.8544921875
+    },
+    {
+      "frame": "R019_ch1_video_01_00-17-25-27.jpg",
+      "iou": 0.600440752669944,
+      "dice": 0.7503442431945768,
+      "instrument_coverage_pct": 7.274414062499999
+    },
+    {
+      "frame": "R019_ch1_video_01_00-17-26-27.jpg",
+      "iou": 0.8037891268533772,
+      "dice": 0.8912229427344963,
+      "instrument_coverage_pct": 13.472330729166668
+    },
+    {
+      "frame": "R019_ch1_video_01_00-18-41-12.jpg",
+      "iou": 0.29587324981577007,
+      "dice": 0.45663918112027296,
+      "instrument_coverage_pct": 3.313151041666667
+    },
+    {
+      "frame": "R019_ch1_video_01_00-20-50-21.jpg",
+      "iou": 0.06999388070983766,
+      "dice": 0.13083043178415837,
+      "instrument_coverage_pct": 6.431640625
+    },
+    {
+      "frame": "R019_ch1_video_01_00-20-59-28.jpg",
+      "iou": 0.4925053533190578,
+      "dice": 0.6599713055954088,
+      "instrument_coverage_pct": 8.3642578125
+    },
+    {
+      "frame": "R019_ch1_video_01_00-24-02-20.jpg",
+      "iou": 0.6433934858071346,
+      "dice": 0.7830060072206493,
+      "instrument_coverage_pct": 9.638346354166668
+    },
+    {
+      "frame": "R019_ch1_video_01_00-33-46-11.jpg",
+      "iou": 0.7460641494643324,
+      "dice": 0.8545667118739185,
+      "instrument_coverage_pct": 18.129231770833336
+    },
+    {
+      "frame": "R019_ch1_video_01_00-33-46-18.jpg",
+      "iou": 0.7292932497818673,
+      "dice": 0.8434581582665175,
+      "instrument_coverage_pct": 18.736979166666668
+    },
+    {
+      "frame": "R019_ch1_video_01_00-38-41-20.jpg",
+      "iou": 0.4678492239467849,
+      "dice": 0.6374622356495468,
+      "instrument_coverage_pct": 9.599934895833332
+    },
+    {
+      "frame": "R019_ch1_video_01_00-40-58-02.jpg",
+      "iou": 0.34622053344154646,
+      "dice": 0.5143593116299463,
+      "instrument_coverage_pct": 4.016927083333333
+    },
+    {
+      "frame": "R019_ch1_video_01_00-42-53-16.jpg",
+      "iou": 0.8174645097391878,
+      "dice": 0.8995658571143121,
+      "instrument_coverage_pct": 9.060546875
+    },
+    {
+      "frame": "R019_ch1_video_01_00-48-21-17.jpg",
+      "iou": 0.7056084795852664,
+      "dice": 0.8273979498001104,
+      "instrument_coverage_pct": 15.218424479166668
+    },
+    {
+      "frame": "R019_ch1_video_01_00-48-37-20.jpg",
+      "iou": 0.6679802790448082,
+      "dice": 0.8009450560498668,
+      "instrument_coverage_pct": 14.932291666666666
+    },
+    {
+      "frame": "R019_ch1_video_01_00-52-29-09.jpg",
+      "iou": 0.5168710256488271,
+      "dice": 0.6814963393842142,
+      "instrument_coverage_pct": 19.626953125
+    },
+    {
+      "frame": "R019_ch1_video_01_00-52-30-25.jpg",
+      "iou": 0.7082398061571851,
+      "dice": 0.82920419440456,
+      "instrument_coverage_pct": 20.0791015625
+    },
+    {
+      "frame": "R019_ch1_video_01_00-54-14-07.jpg",
+      "iou": 0.4930646545881715,
+      "dice": 0.660473279670762,
+      "instrument_coverage_pct": 6.391927083333333
+    },
+    {
+      "frame": "R019_ch1_video_01_00-57-04-14.jpg",
+      "iou": 0.48005038192751504,
+      "dice": 0.6486946495731188,
+      "instrument_coverage_pct": 12.351236979166668
+    },
+    {
+      "frame": "R019_ch1_video_01_00-57-10-14.jpg",
+      "iou": 0.5755076416850673,
+      "dice": 0.7305678835927947,
+      "instrument_coverage_pct": 10.638346354166666
+    },
+    {
+      "frame": "R019_ch1_video_01_00-58-04-19.jpg",
+      "iou": 0.4014834643912777,
+      "dice": 0.5729407083167529,
+      "instrument_coverage_pct": 4.783854166666666
+    },
+    {
+      "frame": "R019_ch1_video_01_00-58-37-26.jpg",
+      "iou": 0.6564895109927674,
+      "dice": 0.7926274288320969,
+      "instrument_coverage_pct": 29.061523437499996
+    },
+    {
+      "frame": "R019_ch1_video_01_00-58-47-23.jpg",
+      "iou": 0.7935269029560686,
+      "dice": 0.8848787287753392,
+      "instrument_coverage_pct": 27.719075520833332
+    },
+    {
+      "frame": "R019_ch1_video_01_00-59-09-10.jpg",
+      "iou": 0.6279777049335526,
+      "dice": 0.7714819472410208,
+      "instrument_coverage_pct": 21.062174479166668
+    },
+    {
+      "frame": "R019_ch1_video_01_01-00-21-04.jpg",
+      "iou": 0.7243444351597629,
+      "dice": 0.8401389193367871,
+      "instrument_coverage_pct": 14.309244791666668
+    }
+  ]
+}

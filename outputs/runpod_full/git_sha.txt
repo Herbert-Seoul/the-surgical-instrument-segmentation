@@ -1,0 +1,5 @@
+# Git SHA was unavailable at runtime because the RunPod script executed
+# outside the unpacked git repository tree.
+# run_git_sha: null
+# Provenance gap: bundle was surgical-run/f-r-PhD-surgical-/ (verified from tar listing)
+# Bundle SHA-256: see surgical-runpod-bundle.tar.gz

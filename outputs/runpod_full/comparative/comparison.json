@@ -1,0 +1,169 @@
+{
+  "metadata": {
+    "n_folds": 5,
+    "epochs_per_fold": 15,
+    "batch_size": 4,
+    "learning_rate": 0.001,
+    "seed": 42
+  },
+  "models": {
+    "unet": {
+      "mean_iou": 0.7308774946342054,
+      "std_iou": 0.029403943031510508,
+      "ci_95_iou": [
+        0.7051,
+        0.7567
+      ],
+      "mean_dice": 0.8442502540465047,
+      "std_dice": 0.01960805567947864,
+      "ci_95_dice": [
+        0.8271,
+        0.8614
+      ],
+      "fold_ious": [
+        0.7106,
+        0.7244,
+        0.7628,
+        0.6969,
+        0.7597
+      ],
+      "fold_dices": [
+        0.8308,
+        0.8402,
+        0.8655,
+        0.8214,
+        0.8634
+      ]
+    },
+    "deeplabv3": {
+      "mean_iou": 0.7573907390237178,
+      "std_iou": 0.0426457969404758,
+      "ci_95_iou": [
+        0.72,
+        0.7948
+      ],
+      "mean_dice": 0.8614086797992713,
+      "std_dice": 0.027848733328935935,
+      "ci_95_dice": [
+        0.837,
+        0.8858
+      ],
+      "fold_ious": [
+        0.7545,
+        0.811,
+        0.7766,
+        0.6943,
+        0.7505
+      ],
+      "fold_dices": [
+        0.8601,
+        0.8956,
+        0.8743,
+        0.8196,
+        0.8575
+      ]
+    }
+  },
+  "statistical_comparison": {
+    "pairwise_comparisons": [
+      {
+        "model_a": "unet",
+        "model_b": "deeplabv3",
+        "iou": {
+          "comparison": "UNET vs DEEPLABV3",
+          "metric": "IoU",
+          "model_a": {
+            "name": "UNET",
+            "mean": 0.7309,
+            "std": 0.0294,
+            "ci_95": [
+              0.7079,
+              0.7539
+            ],
+            "scores": [
+              0.7106,
+              0.7244,
+              0.7628,
+              0.6969,
+              0.7597
+            ]
+          },
+          "model_b": {
+            "name": "DEEPLABV3",
+            "mean": 0.7574,
+            "std": 0.0426,
+            "ci_95": [
+              0.7228,
+              0.7904
+            ],
+            "scores": [
+              0.7545,
+              0.811,
+              0.7766,
+              0.6943,
+              0.7505
+            ]
+          },
+          "statistical_test": {
+            "test_type": "paired_t_test",
+            "t_statistic": -1.5072,
+            "p_value": 0.206237,
+            "alpha": 0.05,
+            "is_significant": false
+          },
+          "effect_size": {
+            "cohens_d": -0.674,
+            "interpretation": "medium"
+          }
+        },
+        "dice": {
+          "comparison": "UNET vs DEEPLABV3",
+          "metric": "Dice",
+          "model_a": {
+            "name": "UNET",
+            "mean": 0.8443,
+            "std": 0.0196,
+            "ci_95": [
+              0.8289,
+              0.8596
+            ],
+            "scores": [
+              0.8308,
+              0.8402,
+              0.8655,
+              0.8214,
+              0.8634
+            ]
+          },
+          "model_b": {
+            "name": "DEEPLABV3",
+            "mean": 0.8614,
+            "std": 0.0278,
+            "ci_95": [
+              0.8381,
+              0.8814
+            ],
+            "scores": [
+              0.8601,
+              0.8956,
+              0.8743,
+              0.8196,
+              0.8575
+            ]
+          },
+          "statistical_test": {
+            "test_type": "paired_t_test",
+            "t_statistic": -1.5124,
+            "p_value": 0.204974,
+            "alpha": 0.05,
+            "is_significant": false
+          },
+          "effect_size": {
+            "cohens_d": -0.6764,
+            "interpretation": "medium"
+          }
+        }
+      }
+    ]
+  }
+}

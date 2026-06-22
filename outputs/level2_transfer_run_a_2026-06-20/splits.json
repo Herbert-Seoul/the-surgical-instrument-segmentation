@@ -1,0 +1,28 @@
+{
+  "strategy": "video-level (no frame leakage)",
+  "seed": 42,
+  "train_videos": [
+    "video43"
+  ],
+  "val_videos": [
+    "video01",
+    "video26"
+  ],
+  "test_videos": [
+    "video12",
+    "video17",
+    "video24"
+  ],
+  "train_frames": 6,
+  "val_frames": 12,
+  "test_frames": 18,
+  "video_frame_counts": {
+    "video24": 6,
+    "video12": 6,
+    "video17": 6,
+    "video26": 6,
+    "video01": 6,
+    "video43": 6
+  },
+  "test_annotated_frames": 18
+}

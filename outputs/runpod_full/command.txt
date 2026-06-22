@@ -1,0 +1,19 @@
+# Exact training command (from runpod/runpod_full_cv.sh)
+# Invoked as: RUN_MODE=full EPOCHS=15 N_FOLDS=5 BATCH_SIZE=4 bash surgical-run/runpod/runpod_full_cv.sh
+
+PYTHONPATH=src python train_comparative.py \
+  --frame-dir data/full_dataset/frames \
+  --mask-dir data/full_dataset/masks \
+  --models unet deeplabv3 \
+  --n-folds 5 \
+  --epochs 15 \
+  --learning-rate 0.001 \
+  --seed 42 \
+  --batch-size 4 \
+  --output-dir outputs/runpod_full/comparative
+
+# Data preparation (ran first):
+# python scripts/prepare_full_dataset.py \
+#   --source-dir datasets/CholecSeg8k \
+#   --output-frame-dir data/full_dataset/frames \
+#   --output-mask-dir data/full_dataset/masks

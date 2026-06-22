@@ -1,0 +1,159 @@
+{
+  "strategy": "leave-videos-out cross-validation (no frame leakage)",
+  "n_folds": 5,
+  "seed": 42,
+  "total_videos": 17,
+  "total_frames": 8080,
+  "all_videos": [
+    "video01",
+    "video09",
+    "video12",
+    "video17",
+    "video18",
+    "video20",
+    "video24",
+    "video25",
+    "video26",
+    "video27",
+    "video28",
+    "video35",
+    "video37",
+    "video43",
+    "video48",
+    "video52",
+    "video55"
+  ],
+  "folds": [
+    {
+      "fold_id": 1,
+      "train_videos": [
+        "video18",
+        "video20",
+        "video24",
+        "video25",
+        "video26",
+        "video27",
+        "video28",
+        "video35",
+        "video37",
+        "video43",
+        "video48",
+        "video52",
+        "video55"
+      ],
+      "val_videos": [
+        "video01",
+        "video09",
+        "video12",
+        "video17"
+      ],
+      "num_train_frames": 5600,
+      "num_val_frames": 2480
+    },
+    {
+      "fold_id": 2,
+      "train_videos": [
+        "video01",
+        "video09",
+        "video12",
+        "video17",
+        "video26",
+        "video27",
+        "video28",
+        "video35",
+        "video37",
+        "video43",
+        "video48",
+        "video52",
+        "video55"
+      ],
+      "val_videos": [
+        "video18",
+        "video20",
+        "video24",
+        "video25"
+      ],
+      "num_train_frames": 6480,
+      "num_val_frames": 1600
+    },
+    {
+      "fold_id": 3,
+      "train_videos": [
+        "video01",
+        "video09",
+        "video12",
+        "video17",
+        "video18",
+        "video20",
+        "video24",
+        "video25",
+        "video35",
+        "video37",
+        "video43",
+        "video48",
+        "video52",
+        "video55"
+      ],
+      "val_videos": [
+        "video26",
+        "video27",
+        "video28"
+      ],
+      "num_train_frames": 6800,
+      "num_val_frames": 1280
+    },
+    {
+      "fold_id": 4,
+      "train_videos": [
+        "video01",
+        "video09",
+        "video12",
+        "video17",
+        "video18",
+        "video20",
+        "video24",
+        "video25",
+        "video26",
+        "video27",
+        "video28",
+        "video48",
+        "video52",
+        "video55"
+      ],
+      "val_videos": [
+        "video35",
+        "video37",
+        "video43"
+      ],
+      "num_train_frames": 6640,
+      "num_val_frames": 1440
+    },
+    {
+      "fold_id": 5,
+      "train_videos": [
+        "video01",
+        "video09",
+        "video12",
+        "video17",
+        "video18",
+        "video20",
+        "video24",
+        "video25",
+        "video26",
+        "video27",
+        "video28",
+        "video35",
+        "video37",
+        "video43"
+      ],
+      "val_videos": [
+        "video48",
+        "video52",
+        "video55"
+      ],
+      "num_train_frames": 6800,
+      "num_val_frames": 1280
+    }
+  ],
+  "notes": "Each fold holds out a disjoint subset of videos for validation. No video appears in both train and val within any fold. All annotated frames from held-out videos are used for evaluation."
+}
