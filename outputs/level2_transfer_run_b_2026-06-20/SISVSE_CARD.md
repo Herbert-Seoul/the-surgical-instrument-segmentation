@@ -17,16 +17,18 @@ with a Virtual Surgery Environment", MICCAI 2022.
 - **Background (class 0):** ID 0 (background) + IDs 24–29 (organs/tissues) + ID 31 (TheOther_Tissues)
 
 ## Splits Used
-Using the provided 3-fold splits (real_train_1/2/3 and real_val_1/2/3):
-- **Train:** real_train_1 + real_train_2 (6,730 frames)
-- **Val:** real_val_1 (1,135 frames) — for early stopping
-- **Test:** real_val_2 + real_val_3 (2,288 frames) — held-out evaluation
+Mask directories from the SISVSE 3-fold layout (real_train_k / real_val_k):
+- **Train:** real_train_1 + real_train_2
+- **Val:** real_val_1, for early stopping
+- **Test:** real_val_2 + real_val_3
 
-Note: real_train_3 is reserved. This split ensures the test set is never seen during
-training or model selection.
+> **Caution (added 2026-11-28).** In a k-fold layout, real_train_k and real_val_k usually
+> partition the data for fold k, so real_train_1 can contain the images of real_val_2 and
+> real_val_3. Image overlap between these splits was not checked when the runs in this
+> repository were made, so their test results cannot be treated as held-out.
+> The numbers of pairs actually used per run are listed in the run's `TRANSFER_NOTES.md`.
 
 ## Relevance to PhD
-SISVSE provides annotated robotic gastrectomy footage — the closest public dataset to the
-planned SNUH robotic gastrectomy work. Transfer from CholecSeg8k (laparoscopic cholecystectomy)
-to SISVSE (robotic gastrectomy) demonstrates the domain gap and the value of procedure-specific
-fine-tuning.
+SISVSE provides annotated robotic gastrectomy footage, the closest public dataset to the
+planned robotic gastrectomy work. A controlled CholecSeg8k → SISVSE transfer experiment
+needs a fully trained CholecSeg8k checkpoint, a from-scratch control and disjoint splits.

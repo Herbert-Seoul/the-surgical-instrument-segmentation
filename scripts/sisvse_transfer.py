@@ -324,8 +324,13 @@ def train_sisvse(
     return model
 
 
-def write_sisvse_card(output_dir: Path) -> None:
-    (output_dir / "SISVSE_CARD.md").write_text("""\
+def split_overlap(a: SisvseDataset, b: SisvseDataset) -> int:
+    """Number of images (by file stem) that appear in both datasets."""
+    return len({img.stem for img, _ in a.pairs} & {img.stem for img, _ in b.pairs})
+
+
+def write_sisvse_card(output_dir: Path, n_pairs: dict[str, int], overlap: dict[str, int]) -> None:
+    (output_dir / "SISVSE_CARD.md").write_text(f"""\
 # SISVSE Dataset Card
 
 **Name:** SISVSE (Surgical Scene Segmentation Using Semantic Image Synthesis with a Virtual Surgery Environment)
@@ -345,84 +350,87 @@ with a Virtual Surgery Environment", MICCAI 2022.
 - **Background (class 0):** ID 0 (background) + IDs 24–29 (organs/tissues) + ID 31 (TheOther_Tissues)
 
 ## Splits Used
-Using the provided 3-fold splits (real_train_1/2/3 and real_val_1/2/3):
-- **Train:** real_train_1 + real_train_2 (6,730 frames)
-- **Val:** real_val_1 (1,135 frames) — for early stopping
-- **Test:** real_val_2 + real_val_3 (2,288 frames) — held-out evaluation
+Mask directories from the SISVSE 3-fold layout (real_train_k / real_val_k):
+- **Train:** real_train_1 + real_train_2 ({n_pairs['train']} image-mask pairs used)
+- **Val:** real_val_1 ({n_pairs['val']} pairs used), for early stopping
+- **Test:** real_val_2 + real_val_3 ({n_pairs['test']} pairs used)
 
-Note: real_train_3 is reserved. This split ensures the test set is never seen during
-training or model selection.
+Image overlap between splits (by file stem): train/test = {overlap['train_test']},
+train/val = {overlap['train_val']}, val/test = {overlap['val_test']}.
+
+In a k-fold layout, real_train_k and real_val_k usually partition the data for fold k,
+so real_train_1 can contain the images of real_val_2 and real_val_3. The test results
+are held-out only if all overlaps above are 0.
 
 ## Relevance to PhD
-SISVSE provides annotated robotic gastrectomy footage — the closest public dataset to the
-planned SNUH robotic gastrectomy work. Transfer from CholecSeg8k (laparoscopic cholecystectomy)
-to SISVSE (robotic gastrectomy) demonstrates the domain gap and the value of procedure-specific
-fine-tuning.
-""")
+SISVSE provides annotated robotic gastrectomy footage, the closest public dataset to the
+planned robotic gastrectomy work. A controlled CholecSeg8k → SISVSE transfer experiment
+needs a fully trained CholecSeg8k checkpoint, a from-scratch control and disjoint splits.
+""", encoding="utf-8")
 
 
-def write_transfer_notes(output_dir: Path, results: dict) -> None:
-    zs = results.get("zero_shot", {})
-    ft = results.get("fine_tuned", {})
-    fs = results.get("from_scratch", {})
+SETUP_LABELS = {
+    "zero_shot": "Zero-shot (starting checkpoint → SISVSE test)",
+    "fine_tuned": "Fine-tuned on SISVSE train",
+    "from_scratch": "From scratch (ImageNet → SISVSE train)",
+}
 
-    zs_iou = zs.get("macro_iou", 0)
-    ft_iou = ft.get("macro_iou", 0)
-    fs_iou = fs.get("macro_iou", 0)
 
-    improvement = ft_iou - zs_iou
-    vs_scratch = ft_iou - fs_iou
+def write_transfer_notes(
+    output_dir: Path, results: dict, checkpoint: Path, overlap: dict[str, int]
+) -> None:
+    """Write notes that state only what this run supports."""
+    rows = "\n".join(
+        f"| {SETUP_LABELS[name]} | {m['macro_iou']:.4f} | {m['macro_dice']:.4f} | {m['n_frames']} |"
+        for name, m in results.items()
+    )
+    warnings = []
+    if "smoke" in str(checkpoint).lower():
+        warnings.append(
+            f"The starting checkpoint (`{checkpoint}`) looks like a smoke-test model, so the "
+            "zero-shot row does not measure a CholecSeg8k → SISVSE domain gap."
+        )
+    if "from_scratch" not in results:
+        warnings.append(
+            "The from-scratch control was not run, so these results say nothing about "
+            "whether CholecSeg8k pretraining helps."
+        )
+    if overlap["train_test"] > 0:
+        warnings.append(
+            f"{overlap['train_test']} test images also appear in the training split, so the "
+            "fine-tuned score overstates held-out performance."
+        )
+    warning_text = "\n".join(f"- ⚠️ {w}" for w in warnings) or "- None detected."
+    scratch_status = "run" if "from_scratch" in results else "not run (--skip-from-scratch)"
 
     (output_dir / "TRANSFER_NOTES.md").write_text(f"""\
-# Transfer Learning Analysis: CholecSeg8k → SISVSE
+# SISVSE Fine-Tuning Run: Results and Limits
 
-## Summary Table
+## Results
 
 | Setup | Macro IoU (SISVSE test) | Macro Dice | N |
 |---|---|---|---|
-| Zero-shot (CholecSeg8k → SISVSE) | {zs_iou:.4f} | {zs.get('macro_dice', 0):.4f} | {zs.get('n_frames', 0)} |
-| Fine-tuned on SISVSE | {ft_iou:.4f} | {ft.get('macro_dice', 0):.4f} | {ft.get('n_frames', 0)} |
-| From-scratch (ImageNet → SISVSE) | {fs_iou:.4f} | {fs.get('macro_dice', 0):.4f} | {fs.get('n_frames', 0)} |
+{rows}
 
-## What Transferred
+## Setup
 
-1. **Low-level features** (edges, shaft textures, metallic reflections) — these are shared
-   between laparoscopic and robotic instruments.
-2. **Background-instrument contrast detection** — the model learned to distinguish tissue from
-   metal/plastic regardless of specific instrument type.
-3. **Training stability** — fine-tuning from CholecSeg8k weights converges faster than
-   training from ImageNet alone.
+- Starting checkpoint: `{checkpoint}`
+- From-scratch control: {scratch_status}
+- Image overlap: train/test = {overlap['train_test']}, train/val = {overlap['train_val']}, val/test = {overlap['val_test']}
 
-## What Did Not Transfer
+## Warnings
 
-1. **Robotic instrument morphology** — da Vinci instruments have articulated wrists and
-   different head geometries than laparoscopic graspers/hooks.
-2. **Lighting and color space** — robotic surgery has different camera characteristics
-   and illumination patterns.
-3. **Instrument diversity** — SISVSE has 10+ instrument types vs. CholecSeg8k's 2
-   (grasper, L-hook).
-4. **Tissue context** — CholecSeg8k is gallbladder; SISVSE is gastric (stomach, pancreas,
-   spleen, liver all visible).
+{warning_text}
 
-## Key Findings
+## How to read these numbers
 
-- **Domain gap is quantified:** zero-shot IoU = {zs_iou:.4f} vs. fine-tuned = {ft_iou:.4f}
-  (improvement: +{improvement:.4f})
-- **CholecSeg8k pretraining {"helps" if vs_scratch > 0.005 else "shows minimal advantage over"} vs. from-scratch:**
-  fine-tuned = {ft_iou:.4f} vs. from-scratch = {fs_iou:.4f} (delta: {vs_scratch:+.4f})
-- This demonstrates that **procedure-specific data is essential** — the domain gap between
-  cholecystectomy and gastrectomy is real and measurable.
-
-## Implications for PhD Plan
-
-This result directly motivates the SNUH collaboration:
-1. The pipeline works end-to-end on robotic gastrectomy data.
-2. CholecSeg8k pretraining provides a useful initialization.
-3. But SNUH-specific data (robotic gastrectomy with KLASS-standardized procedures) is
-   **necessary** to reach clinically useful performance.
-4. The quantified domain gap ({zs_iou:.4f} → {ft_iou:.4f}) is itself a publishable
-   finding that justifies the data collection effort.
-""")
+- The zero-shot row measures the starting checkpoint on SISVSE. It measures a
+  cholecystectomy → gastrectomy domain gap only if that checkpoint is a fully trained
+  CholecSeg8k model.
+- The fine-tuned row shows what the model reaches after training on SISVSE frames. A
+  benefit of CholecSeg8k pretraining can only be claimed against the from-scratch row.
+- Results count as held-out only if the train/test overlap above is 0.
+""", encoding="utf-8")
 
 
 def main() -> None:
@@ -440,6 +448,11 @@ def main() -> None:
     parser.add_argument("--max-val-pairs", type=int, default=None)
     parser.add_argument("--max-test-pairs", type=int, default=None)
     parser.add_argument("--skip-from-scratch", action="store_true")
+    parser.add_argument(
+        "--allow-overlap",
+        action="store_true",
+        help="Run even if train/val/test splits share images (results are then not held-out)",
+    )
     args = parser.parse_args()
 
     seed_everything(args.seed)
@@ -484,6 +497,18 @@ def main() -> None:
         transform=val_transform,
         max_pairs=args.max_test_pairs,
     )
+
+    overlap = {
+        "train_test": split_overlap(train_ds, test_ds),
+        "train_val": split_overlap(train_ds, val_ds),
+        "val_test": split_overlap(val_ds, test_ds),
+    }
+    print(f"  Image overlap between splits: {overlap}")
+    if any(overlap.values()) and not args.allow_overlap:
+        sys.exit(
+            "Train/val/test splits share images (see counts above), so results would not be "
+            "held-out. Choose disjoint mask directories or pass --allow-overlap."
+        )
 
     test_loader = DataLoader(test_ds, batch_size=args.batch_size, shuffle=False, num_workers=4, pin_memory=True)
 
@@ -541,14 +566,16 @@ def main() -> None:
         print(f"  From-scratch: macro_iou={fs_metrics['macro_iou']:.4f}, macro_dice={fs_metrics['macro_dice']:.4f}")
 
     # === Comparison table ===
-    comparison = {
+    comparison: dict[str, object] = {
         "setup": ["zero_shot", "fine_tuned"] + ([] if args.skip_from_scratch else ["from_scratch"]),
         "description": [
-            "CholecSeg8k-trained model applied directly to SISVSE test set",
-            "CholecSeg8k pretrained, fine-tuned on SISVSE train, evaluated on SISVSE test",
+            "Starting checkpoint applied directly to SISVSE test set",
+            "Starting checkpoint fine-tuned on SISVSE train, evaluated on SISVSE test",
         ] + ([] if args.skip_from_scratch else [
             "ImageNet pretrained, trained on SISVSE train from scratch, evaluated on SISVSE test",
         ]),
+        "starting_checkpoint": str(args.cholecseg_checkpoint),
+        "split_overlap": overlap,
     }
     setup_names = ["zero_shot", "fine_tuned"] + ([] if args.skip_from_scratch else ["from_scratch"])
     for setup_name in setup_names:
@@ -564,8 +591,10 @@ def main() -> None:
     (output_dir / "comparison_table.json").write_text(json.dumps(comparison, indent=2))
 
     # === Write docs ===
-    write_sisvse_card(output_dir)
-    write_transfer_notes(output_dir, results)
+    write_sisvse_card(
+        output_dir, {"train": len(train_ds), "val": len(val_ds), "test": len(test_ds)}, overlap
+    )
+    write_transfer_notes(output_dir, results, args.cholecseg_checkpoint, overlap)
 
     # === Final summary ===
     print(f"\n{'='*60}")

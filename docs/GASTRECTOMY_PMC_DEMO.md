@@ -121,7 +121,7 @@ cd projects/prof-lee-phd-roadmap/repos/surgical-instrument-segmentation
 
 python3 scripts/generate_masks.py \
   --video-path /path/to/public-gastrectomy-videos/clips/pmc3752361_demo_08m00s_30s.mp4 \
-  --model-path <model-weights.pth> (retrain from pipeline; legacy weights quarantined) \
+  --model-path <model-weights.pth> (retrain from pipeline; legacy weights removed) \
   --output-dir outputs/generated/pmc3752361_demo_08m00s_30s \
   --frame-step 5 \
   --max-frames 150 \
@@ -135,7 +135,7 @@ python3 scripts/generate_masks.py \
 The checkpoint in this repository is tracked via Git LFS:
 
 ```text
-<model-weights.pth> (retrain from pipeline; legacy weights quarantined)
+<model-weights.pth> (retrain from pipeline; legacy weights removed)
 LFS oid: sha256:e29f6426207cd1553b36f6999240c69e92c0800873a492772e1cb14625ca1a8e
 size: 168,364,210 bytes
 ```

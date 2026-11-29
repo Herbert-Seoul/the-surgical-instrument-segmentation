@@ -16,7 +16,7 @@
 - ✅ Complete deep learning pipeline for surgical instrument segmentation
 - ✅ Validated on standard benchmark dataset (CholecSeg8k)
 - ✅ Reproducible workflow from data preparation to evaluation
-- ✅ Transfer learning approach achieving competitive performance
+- ✅ Transfer learning baselines (ImageNet-pretrained U-Net and DeepLabV3-ResNet50)
 - ✅ Analysis tools for domain shift and generalization
 
 **What This Repository Does NOT Provide:**
@@ -161,7 +161,7 @@ and the detailed audit note is [`docs/RUNPOD_FULL_CV_RESULTS.md`](docs/RUNPOD_FU
 
 ## Generated Figures & Artifacts
 
-- **Model weights status:** The validated full-CV benchmark (`outputs/runpod_full/`) intentionally reports metrics only and did not save per-fold deployable checkpoints. Legacy `.pth` files were broken Git LFS pointers and have been moved to `quarantine/`. To obtain usable weights, retrain using the committed pipeline and config (see Usage section).
+- **Model weights status:** The validated full-CV benchmark (`outputs/runpod_full/`) intentionally reports metrics only and did not save per-fold deployable checkpoints. Legacy `.pth` files were broken Git LFS pointers and have been removed (see `outputs/LEGACY_CHECKPOINTS_REMOVED.md`). To obtain usable weights, retrain using the committed pipeline and config (see Usage section).
 - **Qualitative visualizations** (`outputs/figures/`): training curves, segmentation samples, and domain-shift illustrations. Curated figures are selected from high-instrument frames; use `scripts/visualize_random_sample.py` with a recorded seed for representative qualitative output.
 - **Public gastrectomy feasibility demo** (`outputs/generated/pmc3752361_demo_08m00s_30s/`): offline application of the CholecSeg8k-trained pipeline to public PMC laparoscopic distal gastrectomy footage. Includes generated masks, overlay QA frames, contact sheet, and JSON statistics. See [`docs/GASTRECTOMY_PMC_DEMO.md`](docs/GASTRECTOMY_PMC_DEMO.md). This is qualitative feasibility evidence only, not gastrectomy-specific validation. **Note:** The generated demo outputs (frames, masks, overlays) are excluded from this public repository for licensing reasons — PMC3752361 is "all rights reserved" and not under an open-access redistribution license. These artifacts can be regenerated locally by running the demo script on the source video.
 
@@ -304,7 +304,7 @@ python scripts/visualize_random_sample.py \
 - `src/surgical_segmentation/` – Core package (models, datasets, training, evaluation modules).
 - `scripts/` – Data prep, inference, and analysis utilities (`prepare_cholecseg8k.py`, `prepare_full_dataset.py`, `generate_masks.py`, `analyze_generated_masks.py`, etc.). Debug scripts in `scripts/debug/`.
 - `outputs/runpod_full/` – Validated full-CV benchmark results (comparison.json, cross_validation_results.json).
-- `quarantine/` – Retracted/broken artifacts preserved for audit trail only. See `quarantine/README.md`.
+- `outputs/level2_transfer_run_*_2026-06-20/` – Exploratory SISVSE fine-tuning runs; not a validated transfer result (see `docs/RESULTS_PROVENANCE.md`, Tier 4).
 - `outputs/figures/` – Training curves, evaluation plots, and qualitative visualizations.
 - `/data` and `/datasets` – Input assets and prepared datasets referenced by the scripts.
 

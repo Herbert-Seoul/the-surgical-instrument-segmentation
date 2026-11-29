@@ -106,8 +106,9 @@ The run was performed with `train_comparative.py` using 15 epochs per fold,
 batch size 4, learning rate 0.001, and seed 42. Evidence is committed under
 `outputs/runpod_full/` and summarized in [`RUNPOD_FULL_CV_RESULTS.md`](RUNPOD_FULL_CV_RESULTS.md).
 
-The previously reported 0.90/0.86 "5-fold" headline remains **retracted**; see
-[`../quarantine/old_comparative/RETRACTION_NOTICE.md`](../quarantine/old_comparative/RETRACTION_NOTICE.md).
+The previously reported 0.90/0.86 "5-fold" headline remains **withdrawn**; the
+artifacts behind it were removed from the repository. See
+[`RESULTS_PROVENANCE.md`](RESULTS_PROVENANCE.md) (Tier 3).
 
 ### Data Preprocessing
 

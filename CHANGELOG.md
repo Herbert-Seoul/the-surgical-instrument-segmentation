@@ -12,8 +12,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   statistical comparison** (U-Net IoU 0.8999 ± 0.0234, DeepLabV3 0.8587 ± 0.0312,
   p = 0.032, Cohen's d = 1.44). The committed `comparison.json` was inconsistent
   with its own per-fold data and was not produced by the shipped `statistics.py`;
-  no genuine cross-validation was ever run. See
-  `quarantine/old_comparative/RETRACTION_NOTICE.md` and `docs/REMEDIATION_PLAN.md`.
+  no genuine cross-validation was ever run. See `docs/RESULTS_PROVENANCE.md`
+  (Tier 3) and `docs/REMEDIATION_PLAN.md`.
 
 ### Added
 - **Validated full-dataset benchmark**: a genuine 5-fold leave-videos-out
@@ -24,13 +24,27 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   Evidence committed under `outputs/runpod_full/`; summary in
   `docs/RUNPOD_FULL_CV_RESULTS.md`. Statistics verified reproducible from the
   committed fold scores via the shipped `statistics.py`.
-- `quarantine/old_comparative/RETRACTION_NOTICE.md` and `docs/REMEDIATION_PLAN.md`
+- `docs/REMEDIATION_PLAN.md`
 - Project metadata badges in README (Python version, License)
 - Reproducibility verification script (`scripts/verify_reproducibility.py`)
 
 ### Changed
 - Test suite reported honestly: **273 tests, 85% coverage** (measured), replacing
   the prior "300+ tests" / "(Planned) 80%" claims.
+- SISVSE transfer notes and dataset cards in `outputs/level2_transfer_run_{a,b}_2026-06-20/`
+  rewritten. Both runs started from a smoke-test checkpoint and skipped the
+  from-scratch control, so they are exploratory only (`docs/RESULTS_PROVENANCE.md`, Tier 4).
+- `scripts/sisvse_transfer.py` now checks image overlap between the train, val and
+  test splits and stops if any is found (override: `--allow-overlap`). Its generated
+  notes state only what the run supports.
+
+### Removed
+- `outputs/comparative/`: the withdrawn comparison table, the hand-assembled
+  `comparison.json`, the leaky single-split training histories and their plots.
+- Legacy figures from the pre-CV workflow that displayed aggregate or best-case
+  metrics without an evidence packet (`outputs/figures/full_dataset_complete_analysis.png`,
+  `full_dataset_analysis.png`, `comprehensive_analysis.png`,
+  `best_segmentation_results.png`, `impressive_segmentation_results.png`).
 
 ### Fixed
 - `statistics.py::paired_ttest` now guards against <2 observations and
@@ -46,7 +60,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - DeepLabV3-ResNet50 segmentation model with ImageNet pretrained backbone
 - U-Net baseline implementation for comparative analysis
 - Binary surgical instrument segmentation (background vs. instrument)
-- Transfer learning approach achieving competitive benchmark performance
+- Transfer learning approach (ImageNet-pretrained backbones)
 
 #### Dataset Support
 - CholecSeg8k dataset preparation scripts
@@ -89,9 +103,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 #### Model Performance — ⛔ RETRACTED
 
 The cross-validation/comparison performance table previously shown here has been
-withdrawn (see the "Retracted" entry under [Unreleased]). No validated
-generalization metric is currently available; only small-sample sanity runs
-(instrument IoU 0.59–0.71 on 4 validation frames) are reproducible from the repo.
+withdrawn (see the "Retracted" entry under [Unreleased]). The validated result is
+the full leave-videos-out benchmark listed under [Unreleased] → Added.
 
 #### Training Configuration
 - Optimizer: Adam (lr=1e-4, weight_decay=1e-4)

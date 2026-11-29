@@ -1,48 +1,39 @@
-# Transfer Learning Analysis: CholecSeg8k → SISVSE
+# SISVSE Fine-Tuning Run B (2026-06-20): Results and Limits
 
-## Summary Table
+> Rewritten on 2026-11-28. The original file was generated from a template that stated
+> findings this run does not support: a pretraining benefit over a from-scratch control
+> that was never run, faster convergence, and a "quantified domain gap".
 
-| Setup | Macro IoU (SISVSE test) | Macro Dice | N |
+## Results
+
+| Setup | Macro IoU (SISVSE test) | Macro Dice | N test frames |
 |---|---|---|---|
-| Zero-shot (CholecSeg8k → SISVSE) | 0.0642 | 0.1148 | 480 |
-| Fine-tuned on SISVSE | 0.4913 | 0.6260 | 480 |
-| From-scratch (ImageNet → SISVSE) | 0.0000 | 0.0000 | 0 |
+| Zero-shot (starting checkpoint → SISVSE test) | 0.0642 | 0.1148 | 480 |
+| Fine-tuned on SISVSE train (1,000 pairs, 5 epochs) | 0.4913 | 0.6260 | 480 |
 
-## What Transferred
+## Setup (from `command.txt` and `run_b.nohup.log`)
 
-1. **Low-level features** (edges, shaft textures, metallic reflections) — these are shared
-   between laparoscopic and robotic instruments.
-2. **Background-instrument contrast detection** — the model learned to distinguish tissue from
-   metal/plastic regardless of specific instrument type.
-3. **Training stability** — fine-tuning from CholecSeg8k weights converges faster than
-   training from ImageNet alone.
+- Starting checkpoint: `outputs/level1_smoke/model_checkpoint.pth`, a smoke-test model
+  trained for 2 epochs on 6 CholecSeg8k frames (macro IoU 0.006 on its 18 test frames;
+  see `../level2_transfer_run_a_2026-06-20/metrics.json`).
+- DeepLabV3-ResNet50, batch size 2, learning rate 0.0005, seed 42.
+- Splits: train = `real_train_1 + real_train_2` (first 1,000 pairs in sorted order),
+  val = `real_val_1` (first 240), test = `real_val_2 + real_val_3` (first 480).
+- From-scratch control: not run (`--skip-from-scratch`).
+- Image overlap between train and test: not checked at run time.
 
-## What Did Not Transfer
+## What these numbers do and do not show
 
-1. **Robotic instrument morphology** — da Vinci instruments have articulated wrists and
-   different head geometries than laparoscopic graspers/hooks.
-2. **Lighting and color space** — robotic surgery has different camera characteristics
-   and illumination patterns.
-3. **Instrument diversity** — SISVSE has 10+ instrument types vs. CholecSeg8k's 2
-   (grasper, L-hook).
-4. **Tissue context** — CholecSeg8k is gallbladder; SISVSE is gastric (stomach, pancreas,
-   spleen, liver all visible).
+- They show that the pipeline runs end to end on public robotic-gastrectomy frames.
+- They do **not** measure a CholecSeg8k → SISVSE domain gap: the starting model was not
+  trained on CholecSeg8k beyond a smoke test.
+- They do **not** show that CholecSeg8k pretraining helps: there is no from-scratch control.
+- They may **not** be held-out: if the SISVSE folds follow the usual k-fold layout,
+  `real_train_1` contains the images of `real_val_2` and `real_val_3`, and both splits
+  take the first N pairs in sorted order, which makes shared images likely.
 
-## Key Findings
+## What a transfer result would need
 
-- **Domain gap is quantified:** zero-shot IoU = 0.0642 vs. fine-tuned = 0.4913
-  (improvement: +0.4271)
-- **CholecSeg8k pretraining helps vs. from-scratch:**
-  fine-tuned = 0.4913 vs. from-scratch = 0.0000 (delta: +0.4913)
-- This demonstrates that **procedure-specific data is essential** — the domain gap between
-  cholecystectomy and gastrectomy is real and measurable.
-
-## Implications for PhD Plan
-
-This result directly motivates the SNUH collaboration:
-1. The pipeline works end-to-end on robotic gastrectomy data.
-2. CholecSeg8k pretraining provides a useful initialization.
-3. But SNUH-specific data (robotic gastrectomy with KLASS-standardized procedures) is
-   **necessary** to reach clinically useful performance.
-4. The quantified domain gap (0.0642 → 0.4913) is itself a publishable
-   finding that justifies the data collection effort.
+1. A CholecSeg8k checkpoint trained with the validated setup (`outputs/runpod_full/`).
+2. Disjoint SISVSE splits. `scripts/sisvse_transfer.py` now refuses overlapping splits.
+3. The from-scratch control with the same training budget.

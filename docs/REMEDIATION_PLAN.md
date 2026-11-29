@@ -1,6 +1,12 @@
 # Remediation Plan
 
 **Date:** 2026-06-14
+
+> **Status (2026-11-28): historical document.** The `quarantine/` folder referenced
+> below was deleted on 2026-06-22, and the withdrawn comparative artifacts it
+> describes were removed from the repository on 2026-11-28. The current audit
+> trail is [`RESULTS_PROVENANCE.md`](RESULTS_PROVENANCE.md).
+
 **Context:** A forensic audit found that the repository's headline scientific
 result — the "5-fold leave-videos-out cross-validation" and the U-Net vs.
 DeepLabV3 statistical comparison : the committed statistics were
